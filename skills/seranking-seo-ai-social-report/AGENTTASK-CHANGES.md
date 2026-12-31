@@ -1,0 +1,20 @@
+# Changes made by AgentTask
+
+Modified by AgentTask. This is not the author's original.
+
+- Upstream repository: https://github.com/seranking/seo-skills
+- Source: https://github.com/seranking/seo-skills/tree/a681ed55113e92449fc9328337c8e1ce13509cfa/skills/seo-ai-social-report
+- Author: SE Ranking
+- Licence: MIT (see LICENSE-UPSTREAM)
+- Date: 2026-12-31
+
+## What changed
+
+- `SKILL.md`: Removed the SE Ranking and Planable connector checks, setup links and tool calls. The report is built from exports the user uploads. Why: they need two vendor accounts.
+- `SKILL.md`: Removed the reference to `assets/report-template.html`; the assistant now builds the page itself with inline SVG charts. Why: the template is not in the author's repository.
+- `SKILL.md`: Added the one-line notice at the top.
+- Added `LICENSE-UPSTREAM` and this file.
+
+## What it can no longer do
+
+It cannot fetch rankings, AI-visibility or social metrics by itself.

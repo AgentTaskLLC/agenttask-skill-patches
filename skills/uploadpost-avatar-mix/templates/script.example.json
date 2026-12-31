@@ -1,0 +1,62 @@
+{
+  "project": "demo",
+  "aspect": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "source": { "type": "script", "url": null },
+  "music_query": "upbeat corporate background, subtle, motivational",
+  "scenes": [
+    {
+      "id": 1,
+      "mode": "fullscreen",
+      "narration": "Hola. Hoy te enseno como convertir cualquier web o guion en un video en segundos.",
+      "bg_visual": {
+        "headline": "De una idea a un video",
+        "subline": "Tu camara + fondo dinamico + sonido",
+        "style": "title_card"
+      },
+      "transition": "fade",
+      "transition_after_sec": 0.6
+    },
+    {
+      "id": 2,
+      "mode": "corner",
+      "look": "<look_id_vertical_close>",
+      "enter": "slide",
+      "narration": "El contenido que quieras mostrar aparece a pantalla completa, y yo me quedo aqui, abajo a la derecha, comentandolo.",
+      "bg_visual": {
+        "headline": "Tu contenido protagonista",
+        "bullets": ["Webs y articulos", "Capturas y graficos", "Animaciones"],
+        "style": "bullets"
+      },
+      "transition": "slide",
+      "transition_after_sec": 0.5
+    },
+    {
+      "id": 3,
+      "_comment": "ejemplo de panel lateral: el bg_visual compone su contenido en la mitad izquierda",
+      "mode": "side",
+      "look": "<look_id_16x9_wide>",
+      "narration": "Y para explicar algo cara a cara mientras se ve el contenido, me pongo a un lado.",
+      "bg_visual": {
+        "headline": "Contenido a la izquierda",
+        "subline": "El avatar ocupa el panel derecho",
+        "style": "title_card"
+      },
+      "transition": "fade",
+      "transition_after_sec": 0.5
+    },
+    {
+      "id": 4,
+      "mode": "bg_only",
+      "narration": "Y cuando hace falta foco total, desaparezco y dejo que el contenido hable por si solo.",
+      "bg_visual": {
+        "headline": "Foco total en el mensaje",
+        "subline": "Mi voz sigue guiando",
+        "style": "fullbleed"
+      },
+      "transition": "fade",
+      "transition_after_sec": 0.0
+    }
+  ]
+}

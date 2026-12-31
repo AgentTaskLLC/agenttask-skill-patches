@@ -1,0 +1,61 @@
+---
+name: finops
+description: "Estimate Terraform cost from a plan and public prices, allocate cluster cost with OpenCost and enforce required cost tags. Use when asked what a PR will cost, who owns this spend, to enforce cost-center tags or find untagged resources. Not for a full PR review: use pr-review for that."
+argument-hint: "[estimate|allocate|tags|audit] [path, PR or namespace]"
+title: "FinOps Command"
+sidebar_label: "finops"
+custom_edit_url: null
+---
+
+> Modified by AgentTask on 2026-12-31: Infracost and its API key removed, missing files added. See AGENTTASK-CHANGES.md.
+
+`/platform-skills:<name>` below refers to the author's other skills. They are not part of this copy: if one is not installed, carry on with your own knowledge of that topic and say so.
+
+Make cost visible before a change merges, attributable after it runs, and impossible to leave untagged.
+
+When this skill loads from a plain-language request instead of the typed command, treat that request as the input: pick the mode it implies and ask only for what it leaves out. However the skill was started, ask before each step that commits, pushes, posts to a pull request or issue, deletes something, or changes a cluster, a host, a cloud account or agent settings.
+
+Read `references/finops.md` before responding. It holds the four-layer tag pattern and what each layer misses, the cost estimate method, OpenCost configuration, and rollback. The working files are in `examples/finops`.
+
+If the required tag keys are not known, ask; if nobody knows, use `owner, cost-center, environment` and say so.
+
+## Where the scripts come from
+
+Paths that start with `examples/` or `references/` are inside this skill's own folder; the scripts are bundled there. Never download a script.
+
+## Mode dispatch
+
+| Mode | What it does |
+|---|---|
+| `estimate` | Monthly cost difference of a Terraform change, worked out here: read `terraform show -json tfplan` (or the .tf diff), list created, changed and removed resources with size, region and count, look up each unit price on the cloud provider's public price page or in a price list or billing export the user supplies, and show the sums |
+| `allocate` | OpenCost via Flux, pointed at the user's Prometheus, with a per-cluster ID |
+| `tags` | The four-layer tag enforcement for the user's keys: provider `default_tags` and validation, the Conftest policy and its tests, the AWS Config rule, the Kyverno policy (Audit first) |
+| `audit` | Find untagged resources and unowned namespaces now: AWS Config compliance for `REQUIRED_TAGS`, namespaces missing cost labels, OpenCost's idle and unallocated cost |
+
+## Rules
+
+- Keep the tag key list identical in every layer, and state it once at the top of the output.
+- Never suggest bypassing the CI gate for a single change; fix the tags or change the rule in Git.
+- Treat an estimate as a direction: give the price source and date for each line, name the usage assumptions, and mark a price you could not find as unknown. Never guess one.
+
+## Corner cases
+
+All four concern layer three, the AWS Config rule `REQUIRED_TAGS`.
+
+| What you see | Why | How to check | What to do |
+|---|---|---|---|
+| An untagged Lambda function or EKS cluster never shows as non-compliant | The rule evaluates a fixed list of resource types (EC2 and VPC resources, load balancers, RDS, Redshift, DynamoDB tables, S3 buckets, Auto Scaling groups, ACM certificates, CloudFormation stacks, CodeBuild projects); other types are not checked | The Resource Types list on the rule's documentation page | Rely on layers one and two for those types, and report untagged spend separately |
+| A tagged resource is flagged, or an untagged one passes | AWS Config does not record tags for every resource type | Whether the resource's configuration item in AWS Config lists its tags, and refreshes when a tag changes | Treat the rule's result for that type as unreliable and cover it in CI |
+| Remediation with `AWS-SetRequiredTags` does nothing | That AWS-managed automation document does not work as a remediation with this rule | The remediation action configured on the rule | Write your own Systems Manager automation document, or fix the tags in Terraform |
+| A seventh required key is not enforced | The rule checks at most six tags, `tag1Key` to `tag6Key` | The rule's input parameters | Add a second rule for the remaining keys |
+
+Source: AWS Config Developer Guide, [required-tags](https://docs.aws.amazon.com/config/latest/developerguide/required-tags.html), read on 2026-12-12.
+
+## Output format
+
+Every mode ends with:
+
+- **Changes**, as exact files and fields
+- **Blast radius**, in one line
+- **Validation**, as commands (`opa test`, `conftest test`, `kubeconform`)
+- **Rollback**

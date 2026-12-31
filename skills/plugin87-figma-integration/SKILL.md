@@ -1,0 +1,35 @@
+---
+name: figma-integration
+description: Keep Figma and code in sync. Map the 3-tier DTCG tokens to Figma Variables (collections + modes), sync in either direction, use the Figma MCP when connected, and verify component parity (variants/states). Use when the user wants to push tokens/components to Figma, pull a design into code, set up token↔Variable sync, or check design-code drift.
+---
+
+> Modified by AgentTask on 2026-12-31: added the missing design-kit files; removed the install step. See AGENTTASK-CHANGES.md.
+
+# Skill: Figma Integration
+
+## Requirements
+
+The files this skill needs from the author's design kit are in this folder:
+`workflows/figma-integration.md`, `tokens/`, `components/` and
+`scripts/validate_tokens.py`. The rest of the kit (other gates, references, the
+design-system library) is not included. State no measured number (no contrast
+ratio, no N/N, no "passes WCAG") for a check that did not run: write "not
+verified" where one would go.
+
+The tokens and components here are the kit's own examples. When the user's
+project has its own tokens or components, use those instead.
+
+Bridge design (Figma) and code (this repo) in both directions. The token JSON stays the source of truth; Figma Variables mirror it.
+
+## Steps
+1. Read `${CLAUDE_SKILL_DIR}/workflows/figma-integration.md` (token↔Variable mapping, sync directions, MCP usage, parity).
+2. Map the 3-tier hierarchy → three Figma collections (Primitives → Semantic → Component) with aliasing; dark/brand/density → Figma **Modes** (`${CLAUDE_SKILL_DIR}/tokens/theming.json`).
+3. Choose ONE authoritative sync direction (code→Figma publish, or Figma→code extract via Tokens Studio / Variables REST API). The other side is generated. Never hand-edit both.
+4. **If a Figma MCP server is connected:** prefer its tools/skills (load its mandatory prerequisite skill first). Use it to read frames/variables/screenshots into code, build Variables/components from our tokens, or wire Code Connect to `${CLAUDE_SKILL_DIR}/components/*`.
+5. Check component parity: Figma variants/properties must cover our variants + sizes + the 8 states; flag gaps.
+
+## Verification (definition of done)
+- Every Figma Variable resolves to a token in `${CLAUDE_SKILL_DIR}/tokens/*.json` (no orphan hex in designs).
+- One authoritative direction; the generated side has zero hand edits.
+- Variant sets cover all 8 states; Code Connect points to the right `${CLAUDE_SKILL_DIR}/components/*` file.
+- After any token import: `python3 ${CLAUDE_SKILL_DIR}/scripts/validate_tokens.py <the project's token files>` passes.

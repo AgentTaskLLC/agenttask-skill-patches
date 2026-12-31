@@ -1,0 +1,10 @@
+# Packages the included tools use. Ask the user before installing any of them.
+numpy>=1.25
+pillow>=10.0
+moviepy>=2.0
+matplotlib>=3.7
+
+# Only for the tools that need them:
+# openai-whisper>=20240930          captions and transcripts, on this computer (large, pulls in torch)
+# praat-parselmouth>=0.4.3          voice_prosody.py and pick_takes.py
+# opencv-contrib-python-headless>=4.10,<5   cutdown.py --mode track
