@@ -129,33 +129,8 @@ Modified copies of other authors' skills, made by AgentTask so they can be used 
 | `kdense-scientific-critical-thinking` | K-Dense-AI/scientific-agent-skills (MIT) | the optional OpenRouter diagram step was removed; the assistant draws diagrams itself, and no account is needed. |
 | `kwp-partner-brand-voice-discover-brand` | MIT | the missing search agent was added as a file; it reads the work accounts you connected or files you upload. |
 | `kwp-partner-zoom-plugin-zoom-mcp` | anthropics/knowledge-work-plugins (MIT) | the webhook.site sign-in step was removed; you still need your own Zoom account and developer app. |
-| `kwp-sales-renewal-radar` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-sales-rep-context` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-sales-route-lead` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; it can reassign leads in your CRM. |
-| `kwp-sales-schedule-meeting` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; it can book meetings on your calendar. |
-| `kwp-sales-setup` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-sales-stakeholder-map` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-sales-team-pipeline` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-sales-update-opportunity` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; it can change records in your CRM. |
-| `kwp-sales-weekly-wrap` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-sales-win-loss-review` | Apache-2.0 | removed the rule against extra confirmations, so actions are shown first; connected accounts are optional. |
-| `kwp-small-business-ad-manager` | anthropics/knowledge-work-plugins (Apach | the Zapier offer was removed; it reads ad reports you export, and with TikTok Ads connected, changes you approve spend real money. |
-| `kwp-small-business-build-connector` | Apache-2.0 | removed Zapier; it finds an existing connector or sets up a file export instead. |
-| `kwp-small-business-call-list` | Apache-2.0 | removed Zapier, Apollo and Clay; added the missing step skills; drafts emails and calendar blocks for your approval. |
-| `kwp-small-business-canva-creator` | anthropics/knowledge-work-plugins (Apach | HubSpot scheduling and the Zapier offer were removed; it designs in your own Canva account and gives you a CSV of posts to schedule. |
-| `kwp-small-business-close-month` | Apache-2.0 | removed Zapier; added the missing step skills; reads your ledger or CSV files. |
-| `kwp-small-business-grow-pipeline` | Apache-2.0 | removed Zapier, Apollo and Clay; added the missing step skills; outreach goes out only on your yes. |
-| `kwp-small-business-marketing-monday` | Apache-2.0 | removed Zapier, Apollo and Clay; added the missing step skills; works from exports if nothing is connected. |
-| `kwp-small-business-monday-brief` | Apache-2.0 | removed Zapier; added the missing step skills; needs no connected account; it uses what you have. |
 | `kwp-small-business-pay-the-bills` | Apache-2.0 | removed Zapier; added the missing step skills; stages bills and never pays without your yes. |
 | `kwp-small-business-plan-payroll` | Apache-2.0 | removed Zapier; added the missing step skills; it handles staff pay data and never submits payroll. |
-| `kwp-small-business-reactivate` | Apache-2.0 | removed Zapier, Apollo and Clay; added the missing step skills; messages go out only on your yes. |
-| `kwp-small-business-report-pack` | Apache-2.0 | removed Zapier; added the missing step skills; A schedule is set only on your yes. |
-| `kwp-small-business-restock` | Apache-2.0 | removed Zapier; added the missing step skills; orders and vendor emails wait for your yes. |
-| `kwp-small-business-smb-onboard` | Apache-2.0 | removed Zapier, Apollo and Clay; added the missing step skills; saves a business profile once you approve it. |
-| `kwp-small-business-smb-router` | Apache-2.0 | removed Zapier, Apollo and Clay; it points to other small-business skills, which you add separately. |
-| `kwp-small-business-social-content-engine` | anthropics/knowledge-work-plugins (Apach | HubSpot scheduling and the Zapier offer were removed; it drafts posts and gives you a CSV to import into your own scheduler. |
-| `kwp-small-business-tax-prep` | Apache-2.0 | removed Zapier; added the missing step skills; US federal tax only; have an accountant check it. |
 | `leoyeai-benefits-navigator` | LeoYeAI/openclaw-master-skills (MIT) | old 2024 limits are now marked as old and one wrong figure was fixed; check current limits on the official page. |
 | `math-proof-siege` | anthropics/claude-plugins-official, plug | the missing judge and worker instructions were added; a run takes hours, uses many sub-agents and runs Python checks on your computer. |
 | `medsci-contribute` | MIT | the need for the author's installer record removed; it sends your files to a public GitHub project only after you confirm. |
