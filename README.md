@@ -26,6 +26,9 @@ Modified copies of other authors' skills, made by AgentTask so they can be used 
 
 | Skill | Licence | Change |
 |---|---|---|
+| `agenttask-superpowers-brainstorming` | obra/superpowers (MIT) | an optional step can save the agreed design as a note in your AgentTask workspace after you agree. |
+| `agenttask-superpowers-executing-plans` | obra/superpowers (MIT) | an optional step can update tasks and add progress comments in your AgentTask workspace after you agree. |
+| `agenttask-superpowers-writing-plans` | obra/superpowers (MIT) | an optional step can create tasks and subtasks from the accepted plan in your AgentTask workspace after you agree. |
 | `agiprolabs-copy-trading` | agiprolabs/claude-trading-skills (MIT) | SolanaTracker, Birdeye and Helius were removed; it reads your own trade export, and copied trades can lose real money. |
 | `agiprolabs-market-microstructure` | agiprolabs/claude-trading-skills (MIT) | Birdeye and Helius were removed; the scripts read a CSV file of trades or candles that you provide. |
 | `agiprolabs-mean-reversion` | agiprolabs/claude-trading-skills (MIT) | the Birdeye download and key were removed; it reads your own price CSV or demo data, and results are not financial advice. |
