@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/anthropics/knowledge-work-plugins
-- Source: https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business/skills/tax-prep
+- Source: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/small-business/skills/tax-prep
 - Licence: Apache-2.0 (LICENSE-UPSTREAM, copied from the repository root)
 - Date of the changes: 2026-12-31
 

@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/AgriciDaniel/claude-ads
-- Source: https://github.com/AgriciDaniel/claude-ads/tree/HEAD/plugins/paid-ads/skills/ads-google
+- Source: https://github.com/AgriciDaniel/claude-ads/tree/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8/plugins/paid-ads/skills/ads-google
 - Upstream revision copied: c2b4bd3f2194
 - Licence: MIT (see LICENSE-UPSTREAM)
 - Date: 2026-12-31

@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/anthropics/knowledge-work-plugins (author: Anthropic)
-- Source: https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/forecast
+- Source: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/forecast
 - Revision copied: cda82fc853026cda5cfac488ea6d931cf5c89859
 - Licence: Apache-2.0 (upstream licence file copied as LICENSE-UPSTREAM; the repository has no NOTICE file)
 - Date of the changes: 2026-12-31

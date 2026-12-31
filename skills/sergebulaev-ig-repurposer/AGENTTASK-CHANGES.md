@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/sergebulaev/instagram-skills
-- Source: https://github.com/sergebulaev/instagram-skills/tree/HEAD/skills/ig-repurposer
+- Source: https://github.com/sergebulaev/instagram-skills/tree/1f72244d5f4c1b189e2a8d545e273b41c88fa229/skills/ig-repurposer
 - Licence: MIT (full text in LICENSE-UPSTREAM)
 - Date of changes: 2026-12-31
 

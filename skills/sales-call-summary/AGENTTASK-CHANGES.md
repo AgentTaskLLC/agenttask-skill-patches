@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/anthropics/knowledge-work-plugins
-- Source: https://github.com/anthropics/knowledge-work-plugins/tree/main/sales/skills/call-summary
+- Source: https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/sales/skills/call-summary
 - Revision copied: cda82fc85302
 - Author: Anthropic (anthropics/knowledge-work-plugins)
 - Licence: Apache-2.0 (upstream text in LICENSE-UPSTREAM)

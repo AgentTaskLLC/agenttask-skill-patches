@@ -4,7 +4,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/anthropics/claude-plugins-official (commit c9308d8f85c0), plugin `claude-for-manufacturing`
 - Author: Anthropic
-- Source: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-for-manufacturing/skills/inspection-to-capa
+- Source: https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-for-manufacturing/skills/inspection-to-capa
 - Licence: Apache-2.0 (full text in LICENSE-UPSTREAM, copied from `plugins/claude-for-manufacturing/LICENSE`; the plugin has no NOTICE file)
 - Date: 2026-12-31
 

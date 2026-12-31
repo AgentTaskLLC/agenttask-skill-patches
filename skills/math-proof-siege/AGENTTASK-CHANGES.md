@@ -4,7 +4,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/anthropics/claude-plugins-official (commit c9308d8f85c0), plugin `math-proof`
 - Author: Anthropic
-- Source: https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-proof/skills/siege
+- Source: https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/math-proof/skills/siege
 - Licence: Apache-2.0 (full text in LICENSE-UPSTREAM, copied from `plugins/math-proof/LICENSE`; the plugin has no NOTICE file)
 - Date: 2026-12-31
 

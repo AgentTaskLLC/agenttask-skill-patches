@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/Upload-Post/avatar-mix
-- Source: https://github.com/Upload-Post/avatar-mix/tree/HEAD/.claude/skills/avatar-mix
+- Source: https://github.com/Upload-Post/avatar-mix/tree/01f91ad5b0e1e16b727f72aa8480b0373828b44b/.claude/skills/avatar-mix
 - Licence: MIT (full text in LICENSE-UPSTREAM)
 - Date: 2026-12-31
 

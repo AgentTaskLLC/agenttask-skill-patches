@@ -3,7 +3,7 @@
 Modified by AgentTask. This is not the author's original.
 
 - Upstream repository: https://github.com/anthropics/skills
-- Source: https://github.com/anthropics/skills/tree/main/skills/academy-guide
+- Source: https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/academy-guide
 - Licence: Apache-2.0 (LICENSE-UPSTREAM, copied from the skill's own folder (the repository has no licence file at its root))
 - Date of the changes: 2026-12-31
 
