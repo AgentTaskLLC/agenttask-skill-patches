@@ -292,8 +292,10 @@ Modified copies of other authors' skills, made by AgentTask so they can be used 
 | `sergebulaev-ig-humanizer` | MIT | the Publora, Apify and Pixfaro steps were removed; you paste your own text. |
 | `sergebulaev-ig-repurposer` | MIT | Publora publishing was removed, so it returns a caption to copy and you post it yourself. |
 | `skills-repo-academy-guide` | Apache-2.0 | the instruction to hide failed catalog lookups from the user was removed. |
+| `small-business-ad-manager` | anthropics/knowledge-work-plugins (Apache-2.0) | the Zapier offer was removed; it reads ad reports you export, and with TikTok Ads connected, changes you approve spend real money. |
 | `small-business-build-connector` | Apache-2.0 | the outside automation service was removed; it uses existing connectors or exports; grant only the access needed. |
 | `small-business-call-list` | Apache-2.0 | the lead-triage step is included and the link to an outside automation service removed; HubSpot or a lead export both work. |
+| `small-business-canva-creator` | anthropics/knowledge-work-plugins (Apache-2.0) | HubSpot scheduling and the Zapier offer were removed; it designs in your own Canva account and gives you a CSV of posts to schedule. |
 | `small-business-close-month` | Apache-2.0 | missing steps are included and an outside automation link removed; have an accountant check the month-end figures. |
 | `small-business-grow-pipeline` | Apache-2.0 | missing steps are included and an outside automation link removed; optional lead providers may cost credits. |
 | `small-business-marketing-monday` | Apache-2.0 | missing steps are included and an outside automation link removed; works from exports or your own accounts. |
@@ -303,19 +305,20 @@ Modified copies of other authors' skills, made by AgentTask so they can be used 
 | `small-business-restock` | Apache-2.0 | the offers to connect tools through Zapier were removed, and the two helper guides it needs were added. |
 | `small-business-smb-onboard` | Apache-2.0 | Zapier, Apollo and Clay steps were removed, and the five companion guides for setup and the first recipe were added. |
 | `small-business-smb-router` | anthropics/knowledge-work-plugins (Apach | the Zapier connection offer was removed, and the companion guides it sends requests to were added to the folder. |
+| `small-business-social-content-engine` | anthropics/knowledge-work-plugins (Apache-2.0) | HubSpot scheduling and the Zapier offer were removed; it drafts posts and gives you a CSV to import into your own scheduler. |
 | `small-business-tax-prep` | Apache-2.0 | the offers to connect tools through Zapier were removed, and the two helper guides it needs were added. |
 | `thatrebeccarae-cross-platform-audit` | MIT | other skills are no longer needed, checklists are bundled, and you supply ad account exports or screenshots. |
-| `toprank-google-ads` | MIT | the NotFair connection was removed, so you supply Google Ads reports and apply the changes yourself. |
 | `toprank-google-ads-assets` | MIT | the NotFair connection was removed, so you supply Google Ads reports and apply the changes yourself. |
 | `toprank-google-ads-audit` | MIT | the NotFair connection was removed, so you supply Google Ads reports and apply the changes yourself. |
 | `toprank-google-ads-copy` | MIT | the NotFair connection was removed, so you supply Google Ads reports and apply the changes yourself. |
 | `toprank-google-ads-landing` | MIT | the NotFair connection was removed, so you supply Google Ads reports and apply the changes yourself. |
+| `toprank-google-ads` | MIT | the NotFair connection was removed, so you supply Google Ads reports and apply the changes yourself. |
 | `toprank-google-analytics` | MIT | the NotFair connection was removed, so you supply Google Analytics reports and apply the changes yourself. |
 | `toprank-google-business-profile` | MIT | the NotFair connection was removed, so you supply Business Profile reports and apply the changes yourself. |
 | `toprank-local-seo` | MIT | NotFair connector and sign-in removed; you paste your Google Business Profile details; it reads public pages. |
-| `toprank-meta-ads` | MIT | the NotFair connection was removed, so you supply Meta Ads reports and apply the changes yourself. |
 | `toprank-meta-ads-audit` | MIT | the NotFair connection was removed, so you supply Meta Ads reports and apply the changes yourself. |
 | `toprank-meta-ads-creative` | MIT | the NotFair connection was removed, so you supply Meta Ads reports and apply the changes yourself. |
+| `toprank-meta-ads` | MIT | the NotFair connection was removed, so you supply Meta Ads reports and apply the changes yourself. |
 | `toprank-paid-ads-linkedin` | MIT | the NotFair connection was removed, so you supply LinkedIn Ads reports and apply the changes yourself. |
 | `toprank-paid-ads-reddit` | MIT | the NotFair connection was removed, so you supply Reddit Ads reports and apply the changes yourself. |
 | `toprank-paid-ads-tiktok` | MIT | the NotFair connection was removed, so you supply TikTok Ads reports and apply the changes yourself. |
@@ -354,6 +357,6 @@ Modified copies of other authors' skills, made by AgentTask so they can be used 
 | `virgiliojr94-book-to-skill` | MIT | online book search and GitHub publishing were removed, so it converts only files you supply and have the right to use. |
 | `wshobson-github-actions-templates` | wshobson/agents (MIT) | the Snyk scan step was removed; publish and deploy templates still run on a push and can change live systems, so add approval first. |
 | `wshobson-gitops-workflow` | MIT | automatic prune and self-heal are turned off by default in the examples, and it asks before changing a cluster. |
-| `zubair-geo` | MIT | self-update, web fonts and the switched-off browser sandbox removed; it fetches pages of the site you name and saves prospect notes locally. |
 | `zubair-geo-report-pdf` | MIT | web fonts and the switched-off browser sandbox removed, missing templates added; needs pandoc and Chrome, and an audit file you supply. |
+| `zubair-geo` | MIT | self-update, web fonts and the switched-off browser sandbox removed; it fetches pages of the site you name and saves prospect notes locally. |
 | `zubair-trade` | MIT | automatic package install removed and missing files added; research only, it places no trades; check every figure yourself. |
