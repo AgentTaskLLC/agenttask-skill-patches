@@ -33,3 +33,11 @@ This skill points to other skills of the same repository. Except for the handove
 ## Handover pointers changed
 
 `superpowers:writing-plans` now reads `writing-plans-agenttask`, so the handover goes to AgentTask's copy of the planning skill. This is the only edit to the author's own sentences (2 places). If AgentTask's copy of the next skill is not installed, use the author's original instead.
+
+## Second round (31 Dec 2026)
+
+After a live trial, the "AgentTask (optional)" section was reworded. Nothing outside that section changed.
+
+- The question is now asked once for the whole job: the note, the task and subtasks made by the planning skill, the progress updates made by the executing skill, and whether the task may be closed at the end. A no holds for the skills that follow.
+- The note gets one line, "AgentTask choices", that records the answer for a later session.
+- Third round: the question has a short form for small jobs, and it now says who can see the note (private unless shared).

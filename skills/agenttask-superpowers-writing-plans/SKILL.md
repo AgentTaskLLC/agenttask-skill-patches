@@ -11,7 +11,7 @@ description: Use when you have a spec or requirements for a multi-step task, bef
 
 Write implementation plans for an engineer who has not seen this codebase or this spec. Assume they write idiomatic code in the project's language once they know the exact interface and the exact test, and that they will make a reasonable choice wherever the plan leaves one open. What they cannot know is what you decided: which files, which names and signatures, which values from the spec, which tests prove each task. Document those. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.
 
-**Announce at start:** "I'm using the writing-plans skill to create the implementation plan."
+**Announce at start:** "I'm using the writing-plans-agenttask skill to create the implementation plan."
 
 **Context:** If working in an isolated worktree, it should have been created via the `superpowers:using-git-worktrees` skill at execution time.
 
@@ -211,7 +211,8 @@ them to review the plan and choose an execution method before implementation.
 
 This section applies only when an AgentTask connector is available in this
 session: an MCP server whose tools include, for example, `search`,
-`list_spaces`, `list_task_groups`, `create_task` and `create_subtask`.
+`list_spaces`, `list_task_groups`, `create_task`, `create_subtask` and
+`link_entities`.
 Tool names may carry a prefix. If there is no such connector, skip this
 section silently and work exactly as the rest of this skill says.
 
@@ -219,12 +220,23 @@ section silently and work exactly as the rest of this skill says.
 before you start the execution skill chosen above.
 
 1. **Search first** (`search`) for an existing task that already covers this
-   plan. If there is one, show it and offer to reuse it.
-2. **Ask once, before the first write.** Say what will be created and where:
-   how many tasks and subtasks, their titles, and the space and group. Look
-   those up (`list_spaces`, `list_task_groups`), suggest one, and let your
-   human partner pick. If they say no, go on without AgentTask and don't ask
-   again.
+   plan, and for the note that holds this plan's design (by the design doc's
+   path or title). If there is a task, show it and offer to reuse it.
+2. **Ask once, unless they already answered.** If your human partner already
+   answered the AgentTask question for this job, earlier in this session or
+   in the design note's "AgentTask choices" line, don't ask again. Use that
+   answer and that space, pick the group yourself (`list_task_groups`) and
+   say in one line what you are about to create. A no given earlier still
+   holds: skip this section. A choice you only read in a note from another
+   session is a suggestion: confirm it in one line before the first write.
+
+   If nobody asked yet, ask now, once, for the rest of the job: how many
+   tasks and subtasks, their titles, the space and group (`list_spaces`,
+   `list_task_groups`; suggest one, let them pick), that subtasks will be
+   marked done with a short comment while the plan is executed, and that the
+   task stays open at the end unless they say now that you may close it.
+   For a small plan (one or two tasks), ask it in two or three lines. If
+   they say no, go on without AgentTask and don't ask again.
 3. **After their yes, create it.** Make one task for the plan (`create_task`)
    and one subtask for each `### Task N` in it (`create_subtask`), in plan
    order, with the plan's own titles. The small checkbox steps stay in the
@@ -233,7 +245,14 @@ before you start the execution skill chosen above.
 4. **Put the plan file's path** in the description of every task you create,
    with the plan's one-sentence goal. When reusing a task, add the path to it
    and keep what is already written there.
-5. **Say what was created or reused,** with its code or link.
+5. **Link the design note to the task** (`link_entities`) if you found the
+   note in step 1. One link, on the task for the plan. If there is no note,
+   don't create one here. If the note is private and the task is not, say
+   so in your summary: teammates who open the task cannot read the note.
+6. **Write their choices in the task description,** in one line headed
+   "AgentTask choices": progress updates yes or no, close at the end yes or
+   no. The executing skill reads it.
+7. **Say what was created, reused and linked,** with its code or link.
 
 Never put secrets, keys or private customer data in a task or subtask. The
 plan file stays the source of truth. If a call to AgentTask fails, say so in

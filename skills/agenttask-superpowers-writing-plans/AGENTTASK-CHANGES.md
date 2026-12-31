@@ -34,4 +34,13 @@ This skill points to other skills of the same repository. Except for the handove
 
 ## Handover pointers changed
 
-`superpowers:executing-plans` now reads `executing-plans-agenttask`, so the handover goes to AgentTask's copy of the executing skill. The pointer to `superpowers:subagent-driven-development` is unchanged. This is the only edit to the author's own sentences (2 places). If AgentTask's copy of the next skill is not installed, use the author's original instead.
+`superpowers:executing-plans` now reads `executing-plans-agenttask`, so the handover goes to AgentTask's copy of the executing skill. The pointer to `superpowers:subagent-driven-development` is unchanged. Together with the announce line (see the third round below), these are the only edits to the author's own sentences (3 places). If AgentTask's copy of the next skill is not installed, use the author's original instead.
+
+## Second round (31 Dec 2026)
+
+After a live trial, the "AgentTask (optional)" section was reworded. Nothing outside that section changed.
+
+- If the user already answered the AgentTask question for this job, the skill does not ask again; it says in one line what it is about to create. A choice read from a note in another session is confirmed in one line first.
+- The design note, if one is found, is linked to the task.
+- The task description gets one line, "AgentTask choices", for the executing skill.
+- Third round: the announce line uses this copy's own name (`writing-plans-agenttask`; one more edit to the author's sentences), the question has a short form for small plans, and the summary warns when a private note is linked to a shared task.

@@ -185,18 +185,30 @@ its brief, not here.
 
 This section applies only when an AgentTask connector is available in this
 session: an MCP server whose tools include, for example, `search`,
-`update_task`, `update_subtask` and `add_comment`.
+`update_task`, `update_subtask`, `add_comment` and `update_note`.
 Tool names may carry a prefix. If there is no such connector, skip this
 section silently and work exactly as the rest of this skill says.
-It also applies only if this plan was already saved to AgentTask. Look for
-the task by the plan file's path or title (`search`). If there is none, skip
-this section; don't create one here.
+If your human partner already said no to AgentTask for this job, earlier in
+this session, skip this section now: no search, no question.
+Otherwise it applies only if this plan was already saved to AgentTask. Look
+for the task by the plan file's path or title (`search`, with a small limit;
+ignore weak matches). If there is none, skip this section; don't create one
+here.
 
-**During Setup, before Task 1.** Ask once, before the first write: name the
-task you found and its space, and say that you will mark it in progress,
-mark its subtasks done as you finish them, and add a short comment for each.
-If your human partner says no, execute the plan without AgentTask. After
-their yes, mark the task in progress (`update_task`) and don't ask again
+**During Setup, before Task 1.** If your human partner already answered the
+AgentTask question for this job, earlier in this session or in the task's
+"AgentTask choices" line, don't ask again: name the task in one line and
+follow that answer. A no recorded there holds too: execute the plan without
+AgentTask. A choice you only read in the task, from another session, is a
+suggestion: confirm it in one line before the first write.
+
+If nobody asked yet, ask once, before the first write: name the task you
+found and its space, say that you will mark it in progress, mark its
+subtasks done as you finish them and add a short comment for each, and ask
+whether you may close the task at the end when everything passes. If they
+say no, execute the plan without AgentTask.
+
+After a yes, mark the task in progress (`update_task`) and don't ask again
 between tasks.
 
 **After each plan task.** Only when the completion contract is met and
@@ -205,6 +217,10 @@ between tasks.
 - mark the matching subtask done (`update_subtask`)
 - add one short progress comment to the task (`add_comment`): what was
   finished, the commit range, and that the task's test run passed
+- in the same comment, one line for each change you made to the plan in this
+  task and for each ruling in the ledger: what the plan said, what you did
+  instead, and why. A reader of the task must not find the plan and the code
+  disagreeing without a note. Write "No plan changes" if there were none
 
 Send these in the same message as the next task's first call. A failing or
 unfinished task gets no update. When you resume from a ledger, check what
@@ -214,9 +230,28 @@ AgentTask already shows and don't repeat comments.
 in progress when you start it and comment on it when it is finished, but
 leave it open.
 
-**At the finish.** Never mark a whole task done unless your human partner
-says so. In your final message, say which tasks are still open and ask
-whether to mark them done.
+**At the finish.** Do this last: after the final review and after your
+human partner has chosen what happens to the branch (merge, pull request,
+keep or discard) and that choice is carried out. Not before, or the record
+is out of date the moment they choose.
+
+- add one closing comment to the task: the review's result, the final test
+  count, where the work is now (merged into which branch, the pull request,
+  or the branch it is kept on), and anything left open
+- if a design note is linked to the task, update its status line so it no
+  longer says the work is not built: what was built, where it is now, and
+  any way the build differs from the design. `update_note` replaces the
+  whole note, so fetch the note first and send its text back unchanged
+  except for that line
+
+Never mark a whole task done unless your human partner said so, now or in
+the answer they gave at the start. "When everything passes" means: every
+plan task is complete, the full test run passes, the final review has no
+open finding they have not accepted, and the branch choice is carried out.
+Work kept on a branch or waiting in a pull request still counts; say in the
+closing comment that it is not merged. If they said you may close it and
+all of that holds, mark it done after the closing comment. If not, leave it
+open and say so in your final message; don't ask again.
 
 Never put secrets, keys or private customer data in a comment, and don't
 paste test logs. The ledger stays the record. If a call to AgentTask fails,

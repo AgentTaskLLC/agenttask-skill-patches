@@ -341,15 +341,39 @@ the questions.
 1. **Search first** (`search`) for a note that already holds this design and
    for a task about the same work. If the note exists, offer to update it
    (`update_note`) instead of making a second one.
-2. **Ask once, before the first write.** Say what will be saved and where:
-   the note's title, the space (`list_spaces`), and the task it would be
-   linked to, if you found one. Let your human partner pick the space. If
-   they say no, go on without AgentTask and don't ask again.
+2. **Ask once, for the whole job, before the first write.** One question
+   covers this skill and the planning and executing skills that follow:
+   - now: save the design as a note. Give its title, the space
+     (`list_spaces`), who will be able to see it, and the task it would be
+     linked to, if you found one. A new note is private to your human
+     partner unless the tool is told otherwise: say so, and offer to share
+     it with the space if teammates should read it
+   - when the plan is accepted: one task with a subtask for each plan task,
+     in the same space, linked to this note
+   - while the plan is executed: subtasks marked done and a short progress
+     comment for each
+   - at the end: the task stays open unless they say now that you may close
+     it when everything passes
+
+   For a small job (a short design, a plan of one or two tasks), ask it in
+   two or three lines instead of the list, for example: "Track this in
+   AgentTask? A private design note now, a task with subtasks once the plan
+   is accepted, progress as I build, in <space>. I leave the task open at
+   the end unless you say I may close it."
+
+   Let your human partner pick the space and drop any part. If they say no,
+   go on without AgentTask and don't ask again, in this skill or in the ones
+   that follow. Their answer holds for the rest of the job: the later skills
+   say in one line what they are about to write, and don't ask again.
 3. **After their yes, save the note** (`create_note`) with:
    - a title that names what is being designed
+   - the visibility they chose
    - the agreed design, as approved, and the design doc's path
    - open questions, including the calls you made that they may still change;
      write "None" if there are none
+   - one line headed "AgentTask choices": what they agreed to in step 2 (the
+     space, task and subtasks yes or no, progress updates yes or no, close at
+     the end yes or no), so a later session can read it
 4. **Link the note to the task** if one exists and they agreed, for example
    with `link_entities`. If none exists, don't create one here.
 5. **Say what was saved,** with its link, then go on to the plan.

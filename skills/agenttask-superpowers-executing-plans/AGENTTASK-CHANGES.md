@@ -41,3 +41,12 @@ This skill points to other skills of the same repository. Except for the handove
 ## Handover pointers changed
 
 The sentence that names the planning skill now also names `writing-plans-agenttask`. This is the only edit to the author's own sentences (1 place). If AgentTask's copy of the next skill is not installed, use the author's original instead.
+
+## Second round (31 Dec 2026)
+
+After a live trial, the "AgentTask (optional)" section was reworded. Nothing outside that section changed.
+
+- If the user already answered the AgentTask question for this job, the skill does not ask again.
+- Each progress comment now lists the changes made to the plan in that task, or says there were none.
+- At the finish the skill adds a closing comment and updates the status line of a linked design note. It closes the task only if the user said so, at the start or now.
+- Third round: an earlier no is checked before any search; the closing step now comes after the branch choice is carried out; "when everything passes" is defined; the note update keeps the rest of the note unchanged.
