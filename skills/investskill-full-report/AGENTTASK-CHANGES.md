@@ -18,3 +18,7 @@ Modified by AgentTask. This is not the author's original.
 ## What this copy can no longer do
 
 - It cannot hand work to the author's other skills listed in SKILL.md (ETF, portfolio, tax, screening and similar).
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output Format". With an AgentTask connector in the session, it offers to save the investment thesis and score card as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

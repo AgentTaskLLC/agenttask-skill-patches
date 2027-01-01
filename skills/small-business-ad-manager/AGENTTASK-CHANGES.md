@@ -28,3 +28,7 @@ Modified by AgentTask. This is not the author's original.
 
 - TikTok Ads, Canva, HubSpot, QuickBooks, Shopify and Square stay as optional accounts of your own.
 - The page style in `shared/` loads fonts from Google Fonts when a finished page is opened.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Closing offer". With an AgentTask connector in the session, it offers to save the ad account review as a note and to create one linked task with one subtask for each of the changes still to be made, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

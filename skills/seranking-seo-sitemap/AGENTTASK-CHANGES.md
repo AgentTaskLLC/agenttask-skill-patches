@@ -20,3 +20,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot crawl a large site by itself; full orphan and missing-page checks need a crawl export.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the sitemap report as a note and to create one linked task with one subtask for each of the groups of recommended changes, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

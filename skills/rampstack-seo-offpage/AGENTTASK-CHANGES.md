@@ -20,3 +20,7 @@ Why: the skill should be usable without an account at an outside SEO data servic
 ## What this copy can no longer do
 
 It cannot monitor backlinks or show a domain rating trend by itself. Those figures appear only if the user supplies an export.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the off-page strategy plan as a note and to create one linked task with one subtask for each of the tactics planned for the first quarter, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

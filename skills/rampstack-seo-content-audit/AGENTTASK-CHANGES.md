@@ -22,3 +22,7 @@ Why: redirects and deletions on a live site should happen only after the user ag
 ## What this copy can no longer do
 
 It does not change the live website on its own. It still makes every keep, update, merge, redirect and delete recommendation.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the content audit summary report as a note and to create one linked task with one subtask for each of the implementation roadmap steps, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

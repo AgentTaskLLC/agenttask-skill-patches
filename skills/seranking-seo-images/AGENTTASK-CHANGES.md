@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot see images that only appear after JavaScript runs, unless the assistant has a browser, and it no longer maps a whole domain.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the image SEO audit as a note and to create one linked task with one subtask for each of the top 10 remediations, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

@@ -20,3 +20,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It no longer starts an endless background loop by itself or sends results through chat apps.
 - The linked domain skills (training, evaluation, paper writing and others) are not in this folder.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Concluding: Paper Writing". With an AgentTask connector in the session, it offers to save the research findings as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

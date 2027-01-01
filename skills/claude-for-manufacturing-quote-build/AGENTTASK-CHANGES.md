@@ -32,3 +32,7 @@ Modified by AgentTask. This is not the author's original.
 - No feature was removed.
 - The plugin's connector file for Autodesk Fusion is not included. To use Fusion, add its local address yourself, as `skills/custom-connector/reference/known-systems.md` says.
 - The other skills run from the copies in this folder, not as separately installed skills.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to save the customer quote as a note, after a search for an existing note and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

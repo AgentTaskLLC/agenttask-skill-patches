@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 - No scripted search or import from Scopus, Web of Science, OpenAlex or Semantic Scholar.
 - No bulk screening of thousands of records in the background.
 - No automatic PDF download.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Results and data integrity". With an AgentTask connector in the session, it offers to save the PRISMA counts and the QA review log as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

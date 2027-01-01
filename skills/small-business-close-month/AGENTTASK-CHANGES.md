@@ -28,3 +28,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Optional connections to the business's own tools (accounting, payments, CRM, mail, calendar). Uploaded or pasted files work in their place.
 - All of the author's approval steps before sending, posting or writing to a CRM.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to save the monthly close summary as a note and to create one linked task with one subtask for each of the open items, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

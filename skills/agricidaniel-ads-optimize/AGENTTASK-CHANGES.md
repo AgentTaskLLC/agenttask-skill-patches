@@ -23,3 +23,7 @@ The licence file, the upstream third-party notices and this file were also added
 - Hand work over to the author's other `ads-*` skills, unless those are installed too.
 - Use the author's managed installer, command menu or cockpit.
 - Nothing else is lost: the author's repository has no live write adapter either, so account changes were always outside the program.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Procedure". With an AgentTask connector in the session, it offers to save the optimization draft as a note and to create one linked task with one subtask for each of the proposed changes, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

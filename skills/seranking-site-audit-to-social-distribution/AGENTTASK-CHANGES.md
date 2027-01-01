@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It cannot run a full crawl or look up search volumes and competitor keywords by itself.
 - It cannot create, comment on, approve or schedule anything in Planable.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to create one task for the prioritised fix list with one subtask for each of the pages still to be approved or published, after a search for an existing task and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

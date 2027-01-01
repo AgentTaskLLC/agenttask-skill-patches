@@ -23,3 +23,7 @@ Modified by AgentTask. This is not the author's original.
 - Read a brokerage account live, or fetch account history.
 
 The edited files were checked by reading them and, for Python, by parsing them. The scripts were not run.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Workflow". With an AgentTask connector in the session, it offers to save the portfolio analysis report as a note, after a search for an existing note and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

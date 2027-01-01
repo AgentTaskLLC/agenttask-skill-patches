@@ -284,6 +284,43 @@ on `daily-production-report`'s side of the handoff.
 Rendered in the house artifact style (`shared/artifact-style.md`) when the
 output is something the technician will refer back to.
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `create_note` and `update_note`. Tool names may carry a
+prefix. If there is no such connector, skip this section silently and work
+exactly as the rest of this skill says.
+
+**When:** after the diagnosis has been printed in full in the reply, with
+the lockout line first, the ranked causes, the PM adjustment proposal and
+the downtime record summary. The machine comes first: never hold up the
+technician for this. Keep the lockout line at the top of the note and say
+that the diagnosis is an unconfirmed draft. Skip it in batch mode.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the breakdown diagnosis. If there is one, offer
+   to update it (`update_note`) instead of making a second one.
+2. **Ask once, before the first write,** in two or three lines: that you can
+   save the breakdown diagnosis as a note, its title, the space
+   (`list_spaces`; suggest one, let the user pick), and who will be able to
+   see it. A new note is private to the user unless the tool is told
+   otherwise: say so, and offer to share it with the space if teammates
+   should read it. If the user already answered the AgentTask question for
+   this job earlier in this session, use that answer and don't ask again. If
+   they say no, go on without AgentTask and don't ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the breakdown diagnosis as delivered, and the open
+   questions or next steps; write "None" if there are none.
+4. **Say what was saved,** with its link.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This step changes nothing else in this skill: it comes after the skill's own
+result and does not replace any file or message the skill asks for. If a
+call to AgentTask fails, say so in one line and carry on.
+
 ---
 
 ## Edge cases and failure modes

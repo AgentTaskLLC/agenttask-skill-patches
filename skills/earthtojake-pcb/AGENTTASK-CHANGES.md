@@ -19,3 +19,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Nothing in the author's method was removed. The free `cad` tool still has to be installed from the Python package index, so the first setup needs the internet.
 - It does not update the tool by itself.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Before ordering". With an AgentTask connector in the session, it offers to save the board review report as a note and to create one linked task with one subtask for each of the findings to fix, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

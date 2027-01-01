@@ -30,3 +30,7 @@ Why: the skill should be usable without an account at an outside SEO data servic
 ## What this copy can no longer do
 
 It cannot pull keyword, backlink, crawl or ranking data by itself; the user supplies exports. Themes that need missing data are reported as gaps.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the rollup audit report as a note and to create one linked task with one subtask for each of the 90-day roadmap items, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

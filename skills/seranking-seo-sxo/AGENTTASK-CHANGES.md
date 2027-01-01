@@ -20,3 +20,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot see AI Overviews, People Also Ask or packs unless the user pastes the results page.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the SXO report as a note and to create one linked task with one subtask for each of the recommended changes, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

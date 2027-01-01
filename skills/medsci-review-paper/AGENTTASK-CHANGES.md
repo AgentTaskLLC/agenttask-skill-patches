@@ -24,3 +24,7 @@ The licence file, the upstream third-party notices and this file were also added
 
 - Measure writing-pattern density, or run the author's automated reporting audit, unless those skills are installed.
 - Supply the PRISMA-ScR checklist text; use the official checklist.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Step 4 — QC pass". With an AgentTask connector in the session, it offers to create one task for the review article QC list with one subtask for each of the open gaps, after a search for an existing task and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

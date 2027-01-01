@@ -19,3 +19,7 @@ Modified by AgentTask. This is not the author's original.
 
 - No automatic reputation lookup of links or attachments.
 - It does not change mailboxes or accounts itself.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output Format". With an AgentTask connector in the session, it offers to save the incident response report as a note and to create one linked task with one subtask for each of the open containment actions and recommendations, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

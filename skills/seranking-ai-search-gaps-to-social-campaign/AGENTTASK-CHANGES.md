@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It cannot pull AI-visibility data, share of voice or prompt lists by itself.
 - It cannot create or schedule posts in a tool, or track prompts automatically.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to save the AI visibility campaign plan as a note and to create one linked task with one subtask for each of the post drafts, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

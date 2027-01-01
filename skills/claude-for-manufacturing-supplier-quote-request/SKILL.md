@@ -333,6 +333,58 @@ package, produced as an artifact you place. Nothing is written to a system.
 Read `shared/command-center.md`. This closes Chain 5, whose Quality-side
 page is `root-cause-capa`'s — two pages from one run, separate audiences.
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `list_task_groups`, `create_note`, `create_task`,
+`create_subtask` and `link_entities`. Tool names may carry a prefix. If
+there is no such connector, skip this section silently and work exactly as
+the rest of this skill says.
+
+**When:** after Step 8, once the RFQ package, missing-items list and
+candidate suppliers have been printed in the reply and the buyer has
+reviewed them. Never when the restricted-data hard stop applies: nothing
+from that package goes into AgentTask. Keep incumbent prices and bids out.
+This does not release or send anything, and responses stay in the skill's
+own sourcing tracker.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the RFQ package and missing-items list and for
+   a task about the same work. If either exists, show it and offer to update
+   or reuse it.
+2. **Ask once, for both, before the first write,** in two or three lines:
+   that you can save the RFQ package and missing-items list as a note and
+   create one task with one subtask for each of the missing items, linked to
+   the note; the space and group (`list_spaces`, `list_task_groups`; suggest
+   one, let the user pick); and who will be able to see the note. A new note
+   is private to the user unless the tool is told otherwise: say so. The
+   user may take one part and drop the other. If they already answered the
+   AgentTask question for this job earlier in this session, use that answer
+   and don't ask again. If they say no, go on without AgentTask and don't
+   ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the RFQ package and missing-items list as delivered,
+   and the open questions or next steps; write "None" if there are none.
+4. **Create the task** (`create_task`, then `create_subtask` for each of the
+   missing items, in the order and with the titles used in the RFQ package
+   and missing-items list), with one sentence on the goal in its
+   description, and link the note to it (`link_entities`). When reusing a
+   task, add only the subtasks it lacks. If the note is private and the task
+   is not, say so: teammates who open the task cannot read the note.
+5. **Leave everything open.** Don't assign, start or close anything.
+6. **Say what was saved, created and linked,** with codes or links.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This skill's results can hold personal, legal or financial details. Keep the
+note private, leave names and identifying details out of task and subtask
+titles, and say so in your question. This step changes nothing else in this
+skill: it comes after the skill's own result and does not replace any file
+or message the skill asks for. If a call to AgentTask fails, say so in one
+line and carry on.
+
 ---
 
 ## Edge cases and failure modes

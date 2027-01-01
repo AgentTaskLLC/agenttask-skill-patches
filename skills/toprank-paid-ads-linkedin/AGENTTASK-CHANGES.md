@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It cannot read or change a LinkedIn Ads account by itself. Without the user's own connection it works from exported reports and gives a change list for the user to apply.
 - Hand-offs to related skills (for example an audit or copy skill) only work if those are installed.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Execute approved changes safely". With an AgentTask connector in the session, it offers to save the account review as a note and to create one linked task with one subtask for each of the proposed changes, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

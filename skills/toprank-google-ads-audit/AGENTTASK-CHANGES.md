@@ -23,3 +23,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It cannot read or change a Google Ads account by itself. Without the user's own connection it works from exported reports and gives a change list for the user to apply.
 - Hand-offs to related skills (for example an audit or copy skill) only work if those are installed.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Phase 6 — Report". With an AgentTask connector in the session, it offers to save the Google Ads audit report as a note and to create one linked task with one subtask for each of the quick wins, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

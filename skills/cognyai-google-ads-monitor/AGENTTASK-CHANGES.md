@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It does not pull live numbers by itself unless the user already has a read connector for the platform.
 - It does not save findings to a Cogny account.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Listing findings". With an AgentTask connector in the session, it offers to save the weekly ads report as a note and to create one linked task with one subtask for each of the findings to fix, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

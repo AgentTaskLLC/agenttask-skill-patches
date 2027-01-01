@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Pull S&P Capital IQ financials, consensus estimates, transcripts, deals or relationship data by itself.
 - Fill consensus, forward multiples or private-company figures unless the user supplies them or they are public.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Step 4: Format as DOCX". With an AgentTask connector in the session, it offers to save the tear sheet as a note, after a search for an existing note and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

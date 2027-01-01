@@ -66,6 +66,43 @@ Net Income                        $X,XXX
 **Step 7: Archive**
 Confirm the month is closed. Recommend exporting a PDF or CSV snapshot for records.
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `create_note` and `update_note`. Tool names may carry a
+prefix. If there is no such connector, skip this section silently and work
+exactly as the rest of this skill says.
+
+**When:** after Step 7, once the reconciliation and monthly summary have
+been delivered and the user has confirmed the month is closed. If the
+calculated balance and the bank statement still differ, finish that first.
+With several accounts, run it once, after the combined summary.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the month-end close summary. If there is one,
+   offer to update it (`update_note`) instead of making a second one.
+2. **Ask once, before the first write,** in two or three lines: that you can
+   save the month-end close summary as a note, its title, the space
+   (`list_spaces`; suggest one, let the user pick), and who will be able to
+   see it. A new note is private to the user unless the tool is told
+   otherwise: say so. If the user already answered the AgentTask question
+   for this job earlier in this session, use that answer and don't ask
+   again. If they say no, go on without AgentTask and don't ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the month-end close summary as delivered, and the open
+   questions or next steps; write "None" if there are none.
+4. **Say what was saved,** with its link.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This skill's results can hold personal, legal or financial details. Keep the
+note private, and say so in your question. This step changes nothing else in
+this skill: it comes after the skill's own result and does not replace any
+file or message the skill asks for. If a call to AgentTask fails, say so in
+one line and carry on.
+
 ## Doing It by Hand in a Spreadsheet
 1. Download your bank statement PDF for the month (Chase: Statements & Documents; Amex: Statements; most banks: Settings > Documents > Statements).
 2. Export the month's transactions as CSV from your bank.

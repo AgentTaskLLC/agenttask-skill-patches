@@ -311,6 +311,43 @@ Create comprehensive markdown report saved to repository root:
 
 Be prepared to answer follow-up questions: Read `references/follow-up-and-advanced.md` (section "Step 7 detail: Interactive Follow-up") when answering follow-up questions. It holds the common questions with answer guidance.
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `create_note` and `update_note`. Tool names may carry a
+prefix. If there is no such connector, skip this section silently and work
+exactly as the rest of this skill says.
+
+**When:** after Step 6 of the full analysis, once the portfolio report has
+been saved and the user has seen it. Never offer it in the limited offline
+CSV review, where holdings and reports stay local, or when reconciliation
+stopped the review.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the portfolio analysis report. If there is one,
+   offer to update it (`update_note`) instead of making a second one.
+2. **Ask once, before the first write,** in two or three lines: that you can
+   save the portfolio analysis report as a note, its title, the space
+   (`list_spaces`; suggest one, let the user pick), and who will be able to
+   see it. A new note is private to the user unless the tool is told
+   otherwise: say so. If the user already answered the AgentTask question
+   for this job earlier in this session, use that answer and don't ask
+   again. If they say no, go on without AgentTask and don't ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the portfolio analysis report as delivered, and the
+   open questions or next steps; write "None" if there are none.
+4. **Say what was saved,** with its link.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This skill's results can hold personal, legal or financial details. Keep the
+note private, and say so in your question. This step changes nothing else in
+this skill: it comes after the skill's own result and does not replace any
+file or message the skill asks for. If a call to AgentTask fails, say so in
+one line and carry on.
+
 ## Analysis Frameworks
 
 ### Target Allocation Templates

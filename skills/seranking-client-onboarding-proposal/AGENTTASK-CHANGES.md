@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It cannot pull rankings, traffic, competitor keywords or social metrics by itself.
 - It cannot run a site crawl or give a site health score unless the user supplies one.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to save the text of the client proposal as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

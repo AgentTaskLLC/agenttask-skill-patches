@@ -23,3 +23,7 @@ The licence file, the upstream third-party notices and this file were also added
 
 - Search Consensus or Scholar Gateway; citation-ranked semantic search is replaced by ordinary web search and may find fewer papers.
 - Call the author's other MedSci skills, unless those are installed too.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Phase 6: Pre-Proposal Pipeline (Post-Scout)". With an AgentTask connector in the session, it offers to save the ranked meta-analysis topic list as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 
 - The resource lists still name some reference and template files that are not in the repository (for example `references/budget_preparation.md` and `assets/timeline_gantt_template.md`).
 - Funder page limits, budgets and rules are the author's. AgentTask did not check them against current calls.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Checks to Do by Hand". With an AgentTask connector in the session, it offers to save the proposal draft with its submission list as a note and to create one linked task with one subtask for each of the submission steps, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

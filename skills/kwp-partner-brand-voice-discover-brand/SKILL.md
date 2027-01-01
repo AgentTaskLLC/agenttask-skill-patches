@@ -101,6 +101,42 @@ After presenting the report, offer:
 3. **Save report** — store the discovery report to Notion or as a local file
 4. **Expand search** — search additional platforms or deeper if coverage is low
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `create_note` and `update_note`. Tool names may carry a
+prefix. If there is no such connector, skip this section silently and work
+exactly as the rest of this skill says.
+
+**When:** after the discovery report has been presented in step 5, as part
+of the next steps offered in step 6. Offer AgentTask there as one more place
+for the "Save report" option, next to Notion and a local file, not as a
+second question. Skip it if discovery stopped without a report.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the brand discovery report. If there is one,
+   offer to update it (`update_note`) instead of making a second one.
+2. **Ask once, before the first write,** in two or three lines: that you can
+   save the brand discovery report as a note, its title, the space
+   (`list_spaces`; suggest one, let the user pick), and who will be able to
+   see it. A new note is private to the user unless the tool is told
+   otherwise: say so, and offer to share it with the space if teammates
+   should read it. If the user already answered the AgentTask question for
+   this job earlier in this session, use that answer and don't ask again. If
+   they say no, go on without AgentTask and don't ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the brand discovery report as delivered, and the open
+   questions or next steps; write "None" if there are none.
+4. **Say what was saved,** with its link.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This step changes nothing else in this skill: it comes after the skill's own
+result and does not replace any file or message the skill asks for. If a
+call to AgentTask fails, say so in one line and carry on.
+
 ## Open Questions
 
 Open questions arise when the discovery agent encounters ambiguity it cannot resolve:

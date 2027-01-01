@@ -19,3 +19,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Nothing in the author's method was removed. The free `cad` tool still has to be installed from the Python package index, so the first setup needs the internet.
 - It does not update the tool by itself.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Findings". With an AgentTask connector in the session, it offers to save the stress study report as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot measure local-pack rank by itself, and review pages may need to be pasted.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the local SEO report as a note and to create one linked task with one subtask for each of the Critical and High fixes, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

@@ -21,3 +21,7 @@ The licence file, the upstream third-party notices and this file were also added
 ## What the skill can no longer do
 
 - Call the author's other MedSci skills, unless those are installed too.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Phase 10 — Marked (tracked-changes) manuscript for a revision round". With an AgentTask connector in the session, it offers to save the submission audit as a note and to create one linked task with one subtask for each of the open blockers and warnings, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

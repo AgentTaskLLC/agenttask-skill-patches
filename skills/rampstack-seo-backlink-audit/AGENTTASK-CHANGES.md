@@ -25,3 +25,7 @@ Why: the skill should be usable without an account at an outside SEO data servic
 ## What this copy can no longer do
 
 It cannot look up backlinks, lost links or competitor links by itself. A free Search Console links export covers your own site only, so the competitor gap needs an export from another tool.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the backlink audit document as a note and to create one linked task with one subtask for each of the recommendations, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

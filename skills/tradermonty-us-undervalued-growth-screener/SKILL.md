@@ -350,6 +350,42 @@ Generate both JSON and Markdown. The Markdown must include:
 
 Never combine a 2Y base case with a 3Y stress case in one unlabeled column.
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `create_note` and `update_note`. Tool names may carry a
+prefix. If there is no such connector, skip this section silently and work
+exactly as the rest of this skill says.
+
+**When:** only after Step 7, once the prepublication audit and the bundle
+command have both exited 0 and the report and its ZIP have been presented to
+the user. Never during an unfinished run or after an exit code of 2, and it
+is not part of the report or the bundle.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the screening report. If there is one, offer to
+   update it (`update_note`) instead of making a second one.
+2. **Ask once, before the first write,** in two or three lines: that you can
+   save the screening report as a note, its title, the space (`list_spaces`;
+   suggest one, let the user pick), and who will be able to see it. A new
+   note is private to the user unless the tool is told otherwise: say so,
+   and offer to share it with the space if teammates should read it. If the
+   user already answered the AgentTask question for this job earlier in this
+   session, use that answer and don't ask again. If they say no, go on
+   without AgentTask and don't ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the screening report as delivered, and the open
+   questions or next steps; write "None" if there are none.
+4. **Say what was saved,** with its link.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This step changes nothing else in this skill: it comes after the skill's own
+result and does not replace any file or message the skill asks for. If a
+call to AgentTask fails, say so in one line and carry on.
+
 ## Resources
 
 - `references/claude-code-execution.md` — direct local-file execution, cache, compact-context, and handoff contract.

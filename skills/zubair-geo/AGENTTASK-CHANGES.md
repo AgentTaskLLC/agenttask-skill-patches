@@ -23,3 +23,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Update itself from the author's repository.
 - Open the author's local prospect dashboard.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "PDF Report Generation". With an AgentTask connector in the session, it offers to save the GEO report as a note and to create one linked task with one subtask for each of the action plan items, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

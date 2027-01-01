@@ -20,3 +20,7 @@ Modified by AgentTask. This is not the author's original.
 ## Left as the author wrote it
 
 - The typical cost ranges are the author's rough figures. AgentTask did not check them.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Workflow". With an AgentTask connector in the session, it offers to save the insurance audit as a note and to create one linked task with one subtask for each of the action items, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

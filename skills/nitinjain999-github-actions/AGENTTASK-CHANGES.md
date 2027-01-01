@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 ## What this copy can no longer do
 
 - It does not include the author's other `/platform-skills:` skills that it mentions as next steps.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Mode: review". With an AgentTask connector in the session, it offers to create one task for the workflow review with one subtask for each of the findings to fix, after a search for an existing task and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 
 - Connections to the user's own CRM, mail, calendar, chat, call recorder and enrichment tools. All are optional; the skill also works from uploaded or pasted files.
 - Hand-offs to other sales skills by name (for example `update-opportunity`). Where one is not installed, apply the suggestion by hand.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Step 5 - Output". With an AgentTask connector in the session, it offers to create one task for the deal's path to advance with one subtask for each of the steps on that path, after a search for an existing task and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

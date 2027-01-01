@@ -19,3 +19,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot look up volume, difficulty or large long-tail lists by itself.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the keyword niche plan as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

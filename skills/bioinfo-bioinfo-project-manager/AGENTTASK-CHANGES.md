@@ -23,3 +23,7 @@ Modified by AgentTask. This is not the author's original.
 
 - The journal is committed to Git with the project, so it becomes public if you push the project to a public repository.
 - Google Cloud Storage is still named as an optional place for large files. The skill only records its address.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "PHASE 5 — Analytical Checkpoint Protocol". With an AgentTask connector in the session, it offers to save the checkpoint decision log as a note, after a search for an existing note and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

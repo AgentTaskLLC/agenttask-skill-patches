@@ -24,3 +24,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It no longer offers to connect an unlisted tool through Zapier.
 - Commands such as `/close-month` and `cash-flow-snapshot` are not included.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to save the tax packet summary as a note and to create one linked task with one subtask for each of the checklist items, after a search for existing ones and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

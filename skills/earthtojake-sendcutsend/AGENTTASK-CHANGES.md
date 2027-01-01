@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 ## What this copy can no longer do
 
 - It does not install `cad` by itself. Without it, some measurements must come from the user.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Compare and report". With an AgentTask connector in the session, it offers to save the preflight report as a note and to create one linked task with one subtask for each of the next edits, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

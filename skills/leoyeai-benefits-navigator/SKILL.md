@@ -498,6 +498,49 @@ PRO TIPS FOR ALL APPLICATIONS:
     from last year's tax return.
 ```
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `list_task_groups`, `create_task` and `create_subtask`. Tool
+names may carry a prefix. If there is no such connector, skip this section
+silently and work exactly as the rest of this skill says.
+
+**When:** after step 3, once the applications tracker has been created and
+the user has seen it. Say in the question that program names can reveal
+health or money problems and that others in the chosen space may see the
+task; suggest a space only they use. Keep income, household details, Social
+Security numbers and confirmation numbers out of it. The tracker file and
+calendar reminders stay as they are.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a task that already covers the applications tracker. If there is one,
+   show it and offer to reuse it.
+2. **Ask once, before the first write,** in two or three lines: that you can
+   create one task for the applications tracker with one subtask for each of
+   the programs to apply for, how many there are, and the space and group
+   (`list_spaces`, `list_task_groups`; suggest one, let the user pick). If
+   the user already answered the AgentTask question for this job earlier in
+   this session, use that answer and don't ask again. If they say no, go on
+   without AgentTask and don't ask again.
+3. **After their yes, create it** (`create_task`, then `create_subtask` for
+   each of the programs to apply for, in the order and with the titles used
+   in the applications tracker). Put one sentence on the goal in the task
+   description, and where the full text is. When reusing a task, add only
+   the subtasks it lacks and keep what is already written there.
+4. **Leave everything open.** Don't assign, start or close anything: the
+   user and their team decide who does what.
+5. **Say what was created or reused,** with its code or link.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This skill's results can hold personal, legal or financial details. Leave
+names and identifying details out of task and subtask titles, and say so in
+your question. This step changes nothing else in this skill: it comes after
+the skill's own result and does not replace any file or message the skill
+asks for. If a call to AgentTask fails, say so in one line and carry on.
+
 ## If This Fails
 
 If applications are denied or you cannot access programs:

@@ -19,3 +19,7 @@ Modified by AgentTask. This is not the author's original.
 ## What this copy can no longer do
 
 - Nothing was removed. Hand-offs to the author's other skills only work if those are installed.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Mode: triage". With an AgentTask connector in the session, it offers to create one task for the secret findings with one subtask for each of the findings that still need action, after a search for an existing task and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

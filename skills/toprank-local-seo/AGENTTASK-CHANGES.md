@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot read or edit a Google Business Profile or Search Console account through NotFair. The user pastes those details.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Phase 6 — Report". With an AgentTask connector in the session, it offers to save the local SEO report as a note and to create one linked task with one subtask for each of the top 5 fixes, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

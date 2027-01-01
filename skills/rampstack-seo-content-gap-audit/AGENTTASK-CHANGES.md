@@ -26,3 +26,7 @@ Why: the skill should be usable without an account at an outside SEO data servic
 ## What this copy can no longer do
 
 It cannot pull competitor pages, rankings or traffic figures by itself. Without a competitor export, missing topics come only from reading public pages, with no traffic numbers.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the content gap audit document as a note and to create one linked task with one subtask for each of the roadmap actions for the first quarter, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

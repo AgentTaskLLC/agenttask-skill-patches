@@ -153,6 +153,53 @@ Append the score to `{data_dir}/landing-page-history.json` so re-audits can show
 
 `internal_composite` is stored for trend tracking only — it's the internal reference number used by the dollar-lift formula, never shown to the user as a letter grade. On subsequent runs against the same URL, diff the raw dimension measurements and the dollar lift: `LCP 4.2s → 2.1s · Page Speed 45 → 78 · estimated lift $380/mo → $120/mo remaining`. Three measurements moved, no artificial grade flip.
 
+## AgentTask (optional)
+
+*Added by AgentTask. Not part of the author's original skill.*
+
+This section applies only when an AgentTask connector is available in this
+session: an MCP server whose tools include, for example, `search`,
+`list_spaces`, `list_task_groups`, `create_note`, `create_task`,
+`create_subtask` and `link_entities`. Tool names may carry a prefix. If
+there is no such connector, skip this section silently and work exactly as
+the rest of this skill says.
+
+**When:** after the Phase 4 report has been delivered and the score has been
+appended to landing-page-history.json, once the user has seen the report. It
+is not part of the report and does not count toward its 60 lines.
+
+1. **Search first** (`search`, with a small limit; ignore weak matches) for
+   a note that already holds the landing page report and for a task about
+   the same work. If either exists, show it and offer to update or reuse it.
+2. **Ask once, for both, before the first write,** in two or three lines:
+   that you can save the landing page report as a note and create one task
+   with one subtask for each of the ranked fixes, linked to the note; the
+   space and group (`list_spaces`, `list_task_groups`; suggest one, let the
+   user pick); and who will be able to see the note. A new note is private
+   to the user unless the tool is told otherwise: say so. The user may take
+   one part and drop the other. If they already answered the AgentTask
+   question for this job earlier in this session, use that answer and don't
+   ask again. If they say no, go on without AgentTask and don't ask again.
+3. **After their yes, save the note** (`create_note`) with a title that
+   names the subject, the landing page report as delivered, and the open
+   questions or next steps; write "None" if there are none.
+4. **Create the task** (`create_task`, then `create_subtask` for each of the
+   ranked fixes, in the order and with the titles used in the landing page
+   report), with one sentence on the goal in its description, and link the
+   note to it (`link_entities`). When reusing a task, add only the subtasks
+   it lacks. If the note is private and the task is not, say so: teammates
+   who open the task cannot read the note.
+5. **Leave everything open.** Don't assign, start or close anything.
+6. **Say what was saved, created and linked,** with codes or links.
+
+Never put secrets, keys or private customer data in a note, task or comment.
+This skill's results can hold personal, legal or financial details. Keep the
+note private, leave names and identifying details out of task and subtask
+titles, and say so in your question. This step changes nothing else in this
+skill: it comes after the skill's own result and does not replace any file
+or message the skill asks for. If a call to AgentTask fails, say so in one
+line and carry on.
+
 ## Rules
 
 1. **Never score a page without WebFetch'ing it.** The rubric demands evidence. No WebFetch = no score. Ask the user to help if the page is gated or requires auth.

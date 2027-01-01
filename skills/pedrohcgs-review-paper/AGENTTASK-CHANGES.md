@@ -24,3 +24,7 @@ Modified by AgentTask. This is not the author's original.
 
 - It does not file GitHub issues.
 - Checks that belong to the author's other skills (code review, number audit, replication package) run only if those skills are installed.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Findings are validated, not just written (v2.5)". With an AgentTask connector in the session, it offers to save the final manuscript review as a note and to create one linked task with one subtask for each of the major concerns still open, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

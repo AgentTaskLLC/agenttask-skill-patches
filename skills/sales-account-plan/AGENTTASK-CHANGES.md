@@ -22,3 +22,7 @@ Modified by AgentTask. This is not the author's original.
 ## What this copy can no longer do
 
 - Nothing the original did is lost. Sends, posts, bookings and record changes now take one confirmation when the exact action was not already spelled out.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Step 4 - Write the doc and sync the highlights". With an AgentTask connector in the session, it offers to create one task for the action plan with one subtask for each of the dated actions, after a search for an existing task and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

@@ -21,3 +21,7 @@ Modified by AgentTask. This is not the author's original.
 ## What it can no longer do
 
 It cannot fetch a baseline by itself; the plan rests on uploads and any related skill outputs present.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output format". With an AgentTask connector in the session, it offers to save the SEO plan as a note and to create one linked task with one subtask for each of the Phase 0 and Phase 1 work items, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

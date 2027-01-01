@@ -20,3 +20,7 @@ Modified by AgentTask. This is not the author's original.
 ## What this copy can no longer do
 
 - One combined PDF for several tickers, or PDF pages for a portfolio, watchlist, screen or earnings calendar; the author's script never drew these.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "File Output". With an AgentTask connector in the session, it offers to save the trade research report as a note, after a search for an existing note and one question to the user. It tells the user that the results can hold personal, legal or financial details. Without a connector the section is skipped. Nothing else was changed or removed for this.

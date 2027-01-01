@@ -24,3 +24,7 @@ Modified by AgentTask. This is not the author's original.
 - It never sends anything to an AgentCM server. AgentCM is an optional app; the files it leaves in a project folder are still read, and payloads for it are saved for the user to send.
 - It does not install Python packages by itself.
 - Tags it finds do not appear in AgentCM until the user sends the payload.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Completeness Metrics". With an AgentTask connector in the session, it offers to save the takeoff summary as a note and to create one linked task with one subtask for each of the gaps to check, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.

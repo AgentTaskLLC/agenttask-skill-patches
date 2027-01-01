@@ -28,3 +28,7 @@ Modified by AgentTask. This is not the author's original.
 - No feature was removed.
 - The plugin's connector file for Autodesk Fusion is not included. To use Fusion, add its local address yourself, as `skills/custom-connector/reference/known-systems.md` says.
 - The other skills run from the copies in this folder, not as separately installed skills.
+
+## AgentTask step (added 2026-12-31)
+
+One section, "AgentTask (optional)", was added to `SKILL.md`, after "Output". With an AgentTask connector in the session, it offers to save the drafted 8D as a note and to create one linked task with one subtask for each of the corrective actions in D5, after a search for existing ones and one question to the user. Without a connector the section is skipped. Nothing else was changed or removed for this.
