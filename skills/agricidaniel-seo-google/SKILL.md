@@ -16,7 +16,7 @@ metadata:
   category: seo
 ---
 
-> Modified by AgentTask on 2026-12-31: an optional AgentTask step was added. See AGENTTASK-CHANGES.md.
+> Modified by AgentTask on 2026-12-31: the files this skill needs from the author's repository are in `shared/`, inside this skill's folder, and paths that start with `shared/` begin at this folder. Before the first script runs, ask the user, then run `shared/scripts/claude-seo setup`, which downloads Python packages and Chromium. See AGENTTASK-CHANGES.md.
 
 # Google SEO APIs
 
@@ -31,7 +31,7 @@ service account -- run `/seo google setup` for step-by-step instructions.
 
 Before executing any command, check credentials:
 ```bash
-"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run google_auth.py --check --json
+"shared/scripts/claude-seo" run google_auth.py --check --json
 ```
 
 Config file: `~/.config/claude-seo/google-api.json`, or `google-api.json` in `CLAUDE_SEO_PROFILE_DIR` when a project sets one (see `references/auth-setup.md`, Per-Project Profiles).
@@ -91,7 +91,7 @@ Always communicate the detected tier before running commands.
 
 Combined Lighthouse lab data + CrUX field data.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run pagespeed_check.py <url> --json`
+**Script:** `"shared/scripts/claude-seo" run pagespeed_check.py <url> --json`
 **Reference:** `references/pagespeed-crux-api.md` (Core Web Vitals thresholds: `references/crux-history-api.md`)
 **Report the Lighthouse build** from the output's `lighthouse_version` field instead of assuming the latest release.
 **Default:** Both mobile + desktop strategies, all Lighthouse categories.
@@ -103,13 +103,13 @@ Chrome user metrics). CrUX tries URL-level first, falls back to origin-level.
 
 CrUX field data only (no Lighthouse run). Faster.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run pagespeed_check.py <url> --crux-only --json`
+**Script:** `"shared/scripts/claude-seo" run pagespeed_check.py <url> --crux-only --json`
 
 ### `/seo google crux-history <url>`
 
 25-week CrUX History trends. Shows whether CWV metrics are improving, stable, or degrading.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run crux_history.py <url> --json`
+**Script:** `"shared/scripts/claude-seo" run crux_history.py <url> --json`
 **Reference:** `references/crux-history-api.md`
 
 Output includes per-metric trend direction, percentage change, and weekly p75 values.
@@ -122,8 +122,8 @@ Output includes per-metric trend direction, percentage change, and weekly p75 va
 
 Search Analytics: clicks, impressions, CTR, position for last 28 days.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run gsc_query.py --property <property> --json`
-**Site URL or host instead of a property** (every site audit): `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run gsc_query.py --domain <audited-domain> --json`
+**Script:** `"shared/scripts/claude-seo" run gsc_query.py --property <property> --json`
+**Site URL or host instead of a property** (every site audit): `"shared/scripts/claude-seo" run gsc_query.py --domain <audited-domain> --json`
 **Which flag:** a GSC property (`sc-domain:example.com`, or a URL-prefix property the user named as such) goes to `--property`; a site URL or host goes to `--domain`, which looks up that site's property and refuses another site's. Never pass a property to `--domain` or leave either flag empty. With neither flag the script names the default property on stderr, or exits if a `sites` mapping is configured (`references/auth-setup.md`).
 **Reference:** `references/search-console-api.md`
 **Default:** 28 days, dimensions=query,page, type=web, limit=1000.
@@ -154,7 +154,7 @@ dimension rows, not the size of every pagination request.
 
 URL Inspection: real indexation status from Google.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run gsc_inspect.py <url> --domain <audited-domain> --json`
+**Script:** `"shared/scripts/claude-seo" run gsc_inspect.py <url> --domain <audited-domain> --json`
 
 Returns: verdict (PASS/FAIL), coverage state, robots.txt status, indexing state,
 page fetch state, canonical selection, rich results. (`mobileUsabilityResult` is deprecated
@@ -164,7 +164,7 @@ in the API; do not report it as a mobile-usability check.)
 
 Batch inspection from a file (one URL per line). Rate limited to 2,000/day per site.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run gsc_inspect.py --batch <file> --domain <audited-domain> --json`
+**Script:** `"shared/scripts/claude-seo" run gsc_inspect.py --batch <file> --domain <audited-domain> --json`
 
 ### `/seo google sitemaps <property>`
 
@@ -172,8 +172,8 @@ List submitted sitemaps with status, errors, warnings. Sitemap contents report
 submitted counts only; URL Inspection API is the indexation truth for whether
 specific URLs are indexed.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run gsc_query.py sitemaps --property <property> --json`
-**Site URL or host instead of a property:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run gsc_query.py sitemaps --domain <audited-domain> --json`
+**Script:** `"shared/scripts/claude-seo" run gsc_query.py sitemaps --property <property> --json`
+**Site URL or host instead of a property:** `"shared/scripts/claude-seo" run gsc_query.py sitemaps --domain <audited-domain> --json`
 
 ---
 
@@ -183,7 +183,7 @@ specific URLs are indexed.
 
 Notify Google of a URL update.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run indexing_notify.py <url> --json`
+**Script:** `"shared/scripts/claude-seo" run indexing_notify.py <url> --json`
 **Reference:** `references/indexing-api.md`
 
 The Indexing API is officially for JobPosting and BroadcastEvent/VideoObject pages.
@@ -195,7 +195,7 @@ when the script reports `missing_indexing_scope`, relay the command it prints.
 
 Batch submit URLs from a file. Tracks quota usage.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run indexing_notify.py --batch <file> --json`
+**Script:** `"shared/scripts/claude-seo" run indexing_notify.py --batch <file> --json`
 
 ---
 
@@ -205,8 +205,8 @@ Batch submit URLs from a file. Tracks quota usage.
 
 Organic traffic report: daily sessions, users, pageviews, bounce rate, engagement.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run ga4_report.py --property <property-id> --json`
-**Site URL or host, or no property ID given** (every site audit): `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run ga4_report.py --domain <audited-domain> --json`
+**Script:** `"shared/scripts/claude-seo" run ga4_report.py --property <property-id> --json`
+**Site URL or host, or no property ID given** (every site audit): `"shared/scripts/claude-seo" run ga4_report.py --domain <audited-domain> --json`
 **Which flag:** a numeric GA4 property ID goes to `--property`; a site URL or host goes to `--domain`. Same rules as `gsc` above.
 **Reference:** `references/ga4-data-api.md`
 **Default:** 28 days, filtered to Organic Search channel group.
@@ -217,8 +217,8 @@ Organic traffic report: daily sessions, users, pageviews, bounce rate, engagemen
 
 Top organic landing pages ranked by sessions.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run ga4_report.py --property <property-id> --report top-pages --json`
-**Site URL or host, or no property ID given:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run ga4_report.py --domain <audited-domain> --report top-pages --json`
+**Script:** `"shared/scripts/claude-seo" run ga4_report.py --property <property-id> --report top-pages --json`
+**Site URL or host, or no property ID given:** `"shared/scripts/claude-seo" run ga4_report.py --domain <audited-domain> --report top-pages --json`
 
 ---
 
@@ -230,7 +230,7 @@ Some third-party studies report a 0.737 correlation between YouTube mentions and
 
 Search YouTube for videos. Returns title, channel, views, likes, duration.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run youtube_search.py search "<query>" --json`
+**Script:** `"shared/scripts/claude-seo" run youtube_search.py search "<query>" --json`
 **Reference:** `references/youtube-api.md`
 **Quota:** 100 units per search (10,000 units/day free).
 
@@ -238,7 +238,7 @@ Search YouTube for videos. Returns title, channel, views, likes, duration.
 
 Detailed video info + tags + top 10 comments.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run youtube_search.py video <video_id> --json`
+**Script:** `"shared/scripts/claude-seo" run youtube_search.py video <video_id> --json`
 **Quota:** 2 units (video details + comments).
 
 ---
@@ -251,7 +251,7 @@ Google NLP entity/sentiment output for internal content-quality checks. Do not t
 
 Full NLP analysis: entities, sentiment, content classification.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run nlp_analyze.py --url <url> --json` or `--text "..."`
+**Script:** `"shared/scripts/claude-seo" run nlp_analyze.py --url <url> --json` or `--text "..."`
 **Reference:** `references/nlp-api.md`
 **Language:** auto-detected by default; add `--language <code>` (BCP-47, e.g. `pt-BR`) only to override the detection. The JSON `language` field reports the code used.
 **Free tier:** 5,000 units/month. Requires billing enabled on GCP project.
@@ -260,7 +260,7 @@ Full NLP analysis: entities, sentiment, content classification.
 
 Entity extraction only (faster, less quota).
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run nlp_analyze.py --url <url> --features entities --json`
+**Script:** `"shared/scripts/claude-seo" run nlp_analyze.py --url <url> --features entities --json`
 
 ---
 
@@ -272,7 +272,7 @@ Gold-standard keyword volume data. Requires Google Ads account.
 
 Generate keyword ideas from seed terms.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run keyword_planner.py ideas "<seed>" --json`
+**Script:** `"shared/scripts/claude-seo" run keyword_planner.py ideas "<seed>" --json`
 **Reference:** `references/keyword-planner-api.md`
 **Requires:** Ads developer token + customer ID in config (Tier 3).
 
@@ -280,7 +280,7 @@ Generate keyword ideas from seed terms.
 
 Search volume for specific keywords (comma-separated).
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run keyword_planner.py volume "<kw1>,<kw2>" --json`
+**Script:** `"shared/scripts/claude-seo" run keyword_planner.py volume "<kw1>,<kw2>" --json`
 
 ---
 
@@ -313,7 +313,7 @@ After any analysis command, offer to generate a PDF, Interactive HTML Workbench,
 
 Generate an enterprise A4 PDF, Interactive HTML Workbench, or multi-sheet XLSX workbook with charts, embedded screenshots, and validated audit data.
 
-**Script:** `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run google_report.py --type <type> --data <json> --domain <domain> --format <pdf|html|xlsx|both|all>`
+**Script:** `"shared/scripts/claude-seo" run google_report.py --type <type> --data <json> --domain <domain> --format <pdf|html|xlsx|both|all>`
 
 | Type | Input | Output |
 |------|-------|--------|
@@ -331,8 +331,8 @@ Generate an enterprise A4 PDF, Interactive HTML Workbench, or multi-sheet XLSX w
 
 **Workflow:**
 1. Run data collection commands (`pagespeed`, `gsc`, `inspect-batch`, or `/seo audit`)
-2. Save JSON output to file: `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run pagespeed_check.py <url> --json > data.json`
-3. Generate report: `"${CLAUDE_PLUGIN_ROOT}/scripts/claude-seo" run google_report.py --type full --data data.json --domain <domain> --format all`
+2. Save JSON output to file: `"shared/scripts/claude-seo" run pagespeed_check.py <url> --json > data.json`
+3. Generate report: `"shared/scripts/claude-seo" run google_report.py --type full --data data.json --domain <domain> --format all`
 
 **Convention:** After completing analysis, suggest: "Generate a PDF or Interactive HTML report? Use `/seo google report <type>`"
 
@@ -365,42 +365,6 @@ Generate an enterprise A4 PDF, Interactive HTML Workbench, or multi-sheet XLSX w
 - Always include data freshness note
 - Save reports as `GOOGLE-API-REPORT-{domain}.md`
 - Markdown/LLM templates in `assets/templates/`: `cwv-audit-report.md`, `gsc-performance-report.md`, `indexation-status-report.md`; distinct from `google_report.py`'s PDF pipeline
-
-## AgentTask (optional)
-
-*Added by AgentTask. Not part of the author's original skill.*
-
-This section applies only when an AgentTask connector is available in this
-session: an MCP server whose tools include, for example, `search`,
-`list_spaces`, `create_note` and `update_note`. Tool names may carry a
-prefix. If there is no such connector, skip this section silently and work
-exactly as the rest of this skill says.
-
-**When:** after an analysis command, once the user has the results and has
-answered this skill's own offer of a PDF, HTML or XLSX report. Save the
-written findings with the data freshness note, and name the report file if
-one was made. Skip it for setup, quotas, URL submissions and single lookups.
-
-1. **Search first** (`search`, with a small limit; ignore weak matches) for
-   a note that already holds the Google SEO report. If there is one, offer
-   to update it (`update_note`) instead of making a second one.
-2. **Ask once, before the first write,** in two or three lines: that you can
-   save the Google SEO report as a note, its title, the space
-   (`list_spaces`; suggest one, let the user pick), and who will be able to
-   see it. A new note is private to the user unless the tool is told
-   otherwise: say so, and offer to share it with the space if teammates
-   should read it. If the user already answered the AgentTask question for
-   this job earlier in this session, use that answer and don't ask again. If
-   they say no, go on without AgentTask and don't ask again.
-3. **After their yes, save the note** (`create_note`) with a title that
-   names the subject, the Google SEO report as delivered, and the open
-   questions or next steps; write "None" if there are none.
-4. **Say what was saved,** with its link.
-
-Never put secrets, keys or private customer data in a note, task or comment.
-This step changes nothing else in this skill: it comes after the skill's own
-result and does not replace any file or message the skill asks for. If a
-call to AgentTask fails, say so in one line and carry on.
 
 ## Technical Notes
 

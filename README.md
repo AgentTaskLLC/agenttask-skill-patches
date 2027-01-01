@@ -72,11 +72,28 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `agricidaniel-ads-tiktok` | MIT | links to full suite removed; TikTok Ads audit files bundled; advice only; an optional step saves the findings to AgentTask if you agree. |
 | `agricidaniel-ads-x` | MIT | links to full suite removed; X Ads audit files bundled; advice only; an optional step saves the findings to AgentTask if you agree. |
 | `agricidaniel-ads-youtube` | MIT | links to full suite removed; YouTube Ads audit files bundled; advice only; an optional step saves the findings to AgentTask if you agree. |
+| `agricidaniel-seo` | AgriciDaniel/claude-seo (MIT) | its sub-skills and scripts are included; packages and Chromium install after you agree; DataForSEO, image and other add-ons are left out. |
+| `agricidaniel-seo-agentic` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install Python packages after you agree, and the option to run Lighthouse locally is turned off. |
+| `agricidaniel-seo-audit` | AgriciDaniel/claude-seo (MIT) | the helpers and scripts it needs are included; packages and Chromium install after you agree; Google, Bing and Moz keys are optional. |
+| `agricidaniel-seo-backlinks` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install Python packages after you agree; Moz and Bing keys are optional. |
+| `agricidaniel-seo-bing` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install packages after you agree, use your own Bing key and can send page addresses to IndexNow. |
+| `agricidaniel-seo-content` | AgriciDaniel/claude-seo (MIT) | the scripts and guides it needs are included; they install Python packages and Chromium after you agree, and open the web pages you name. |
 | `agricidaniel-seo-content-brief` | AgriciDaniel/claude-seo (MIT) | an optional step can save the content brief as a note in your AgentTask workspace after you agree. |
-| `agricidaniel-seo-google` | AgriciDaniel/claude-seo (MIT) | an optional step can save the SEO report as a note in your AgentTask workspace after you agree. |
+| `agricidaniel-seo-drift` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install Python packages after you agree and send page addresses to Google's speed service. |
+| `agricidaniel-seo-ecommerce` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install Python packages after you agree; the DataForSEO steps are optional and paid. |
+| `agricidaniel-seo-google` | AgriciDaniel/claude-seo (MIT) | the scripts it needs are included; they install Python packages after you agree and call Google's APIs with your own key or sign-in. |
+| `agricidaniel-seo-images` | AgriciDaniel/claude-seo (MIT) | the scripts and guides it needs are included; they install Python packages and Chromium after you agree, and open the web pages you name. |
 | `agricidaniel-seo-local` | AgriciDaniel/claude-seo (MIT) | an optional step can save the local SEO analysis as a note and its prioritized actions as a task in your AgentTask workspace after you agree. |
 | `agricidaniel-seo-maps` | AgriciDaniel/claude-seo (MIT) | an optional step can save the maps analysis as a note and its prioritized actions as a task in your AgentTask workspace after you agree. |
+| `agricidaniel-seo-matomo` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install Python packages after you agree and read your own Matomo site with your access token. |
+| `agricidaniel-seo-page` | AgriciDaniel/claude-seo (MIT) | the scripts and guides it needs are included; they install Python packages and Chromium after you agree, and open the web pages you name. |
 | `agricidaniel-seo-plan` | AgriciDaniel/claude-seo (MIT) | an optional step can save the SEO strategy as a note and its roadmap phases as a task in your AgentTask workspace after you agree. |
+| `agricidaniel-seo-posthog` | AgriciDaniel/claude-seo (MIT) | the setup guide and helper it needs are included; it needs your own PostHog account, best connected with read-only access. |
+| `agricidaniel-seo-schema` | AgriciDaniel/claude-seo (MIT) | the scripts and guides it needs are included; they install Python packages and Chromium after you agree, and open the web pages you name. |
+| `agricidaniel-seo-shopify` | AgriciDaniel/claude-seo (MIT) | the scripts and audit files it needs are included; packages install after you agree; works for a store you run, with its Shopify signature. |
+| `agricidaniel-seo-sitemap` | AgriciDaniel/claude-seo (MIT) | the scripts and guides it needs are included; they install Python packages and Chromium after you agree, and open the web pages you name. |
+| `agricidaniel-seo-sxo` | AgriciDaniel/claude-seo (MIT) | the scripts and guides it needs are included; they install Python packages and Chromium after you agree, and open the web pages you name. |
+| `agricidaniel-seo-technical` | AgriciDaniel/claude-seo (MIT) | the files it needs are included; scripts install Python packages after you agree and can use your own Google key or sign-in. |
 | `alexsmedile-bonus-stack` | alexsmedile/hormozi-skills (MIT) | an optional step can save the bonus stack as a note in your AgentTask workspace after you agree. |
 | `alexsmedile-business-model` | alexsmedile/hormozi-skills (MIT) | an optional step can save the business model as a note and its next actions as a task in your AgentTask workspace after you agree. |
 | `alexsmedile-dfy-dwy-diy` | alexsmedile/hormozi-skills (MIT) | an optional step can save the recommendation as a note in your AgentTask workspace after you agree. |
@@ -387,6 +404,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `haoxuanlithuai-cogsci-power-analysis` | haoxuanlithuai/awesome_cognitive_and_neuroscience_skills (MIT) | an optional step can save the power analysis as a note in your AgentTask workspace after you agree. |
 | `haoxuanlithuai-neuroimaging-power-guide` | haoxuanlithuai/awesome_cognitive_and_neuroscience_skills (MIT) | an optional step can save the sample size plan as a note in your AgentTask workspace after you agree. |
 | `haoxuanlithuai-neuropsych-battery-selector` | haoxuanlithuai/awesome_cognitive_and_neuroscience_skills (MIT) | an optional step can save the test battery plan as a note in your AgentTask workspace after you agree. |
+| `hassancs91-level-2-image-generator` | hassancs91/claude-image-generation (MIT) | the bundled compiled program is removed; setup builds it from source after asking, installs npm and system packages, and needs Linux. |
 | `heygen-hyperframes-cli` | Apache-2.0 | removed the usage note and automatic feedback sent to HyperFrames, and added the missing core guide. |
 | `heygen-hyperframes-registry` | Apache-2.0 | the usage note and automatic gap reports to HyperFrames were removed, usage counters are turned off, and the core guide was added. |
 | `heygen-remotion-to-hyperframes` | Apache-2.0 | removed the usage note sent to HyperFrames and added the missing core guide. |
@@ -472,6 +490,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `jordzpope-worker-status-check` | JordzPope/claude-skills-hr-compliance (MIT) | an optional step can save the worker status record as a note in your AgentTask workspace after you agree. |
 | `jordzpope-workforce-data-readout` | JordzPope/claude-skills-hr-business-partners (MIT) | an optional step can save the workforce data readout as a note and its action points as a task in your AgentTask workspace after you agree. |
 | `jordzpope-working-hours-review` | JordzPope/claude-skills-hr-compliance (MIT) | an optional step can save the working hours review as a note and its findings to fix as a task in your AgentTask workspace after you agree. |
+| `kaankiziltug-logo-design` | kaankiziltug/logo-design-skill (MIT) | the library of real company logo files is left out, as the licence does not cover it; notes about those logos, scripts and guides remain. |
 | `kajisho5-ffmpeg-skill` | MIT | removed paths outside the skill folder and added the missing scripts, references and templates. |
 | `kdense-analytical-method-validation` | K-Dense-AI/scientific-agent-skills (MIT) | an optional step can save the validation protocol or report as a note in your AgentTask workspace after you agree. |
 | `kdense-arbor` | K-Dense-AI/scientific-agent-skills (MIT) | an optional step can save the final run report as a note in your AgentTask workspace after you agree. |
@@ -535,6 +554,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `legal-vendor-check` | anthropics/knowledge-work-plugins (Apache-2.0) | an optional step can save the vendor report as a note and its upcoming actions as a task in your AgentTask workspace after you agree. |
 | `leofankm-seo` | leofankm/claude-seo-skill (MIT) | an optional step can save the SEO audit report as a note and its priority actions as a task in your AgentTask workspace after you agree. |
 | `leofankm-seo-agent` | leofankm/claude-seo-skill (MIT) | an optional step can save the AEO analysis as a note and its improvements as a task in your AgentTask workspace after you agree. |
+| `leofankm-seo-audit` | leofankm/claude-seo-skill (MIT) | the scripts and helper instructions it needs are included; it opens the site you name and needs Python, plus Playwright for screenshots. |
 | `leofankm-seo-competitor-analysis` | leofankm/claude-seo-skill (MIT) | an optional step can save the competitor analysis as a note and its priority actions as a task in your AgentTask workspace after you agree. |
 | `leofankm-seo-content` | leofankm/claude-seo-skill (MIT) | an optional step can save the content quality analysis as a note and its recommendations as a task in your AgentTask workspace after you agree. |
 | `leofankm-seo-content-brief` | leofankm/claude-seo-skill (MIT) | an optional step can save the content brief as a note in your AgentTask workspace after you agree. |
@@ -554,6 +574,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `leofankm-seo-schema` | leofankm/claude-seo-skill (MIT) | an optional step can save the schema report as a note and its fixes as a task in your AgentTask workspace after you agree. |
 | `leofankm-seo-sitemap` | leofankm/claude-seo-skill (MIT) | an optional step can save the validation report as a note and its issues as a task in your AgentTask workspace after you agree. |
 | `leofankm-seo-technical` | leofankm/claude-seo-skill (MIT) | an optional step can save the technical SEO audit as a note and its main issues as a task in your AgentTask workspace after you agree. |
+| `leofankm-seo-visual` | leofankm/claude-seo-skill (MIT) | the screenshot script it needs is included; it opens the page you name and needs Python with Playwright installed. |
 | `leoyeai-benefits-navigator` | LeoYeAI/openclaw-master-skills (MIT) | old 2024 limits marked old, one wrong figure fixed; check current limits on the official page; an optional step tracks applications if you agree. |
 | `lyndonkl-research-claim-map` | lyndonkl/claude (MIT) | an optional step can save the claim map as a note in your AgentTask workspace after you agree. |
 | `marketing-brand-review` | anthropics/knowledge-work-plugins (Apache-2.0) | an optional step can save the brand review as a note and its findings as a task in your AgentTask workspace after you agree. |
@@ -565,6 +586,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `math-proof-siege` | anthropics/claude-plugins-official, plug | the missing judge and worker instructions were added; a run takes hours, uses many sub-agents and runs Python checks on your computer. |
 | `medsci-academic-aio` | Aperivue/medsci-skills (MIT) | an optional step can save the checklist as a note and its ranked edits as a task in your AgentTask workspace after you agree. |
 | `medsci-author-strategy` | Aperivue/medsci-skills (MIT) | an optional step can save the strategy report as a note in your AgentTask workspace after you agree. |
+| `medsci-check-reporting` | Aperivue/medsci-skills (MIT; checklists CC BY or CC0) | 29 checklists without a clear open licence are left out; 20 remain, such as CONSORT and PRISMA. For others, supply the official file. |
 | `medsci-contribute` | MIT | the need for the author's installer record removed; it sends your files to a public GitHub project only after you confirm. |
 | `medsci-cross-national` | Aperivue/medsci-skills (MIT) | an optional step can save the comparison report as a note in your AgentTask workspace after you agree. |
 | `medsci-define-variables` | MIT | skill links removed, scripts bundled; search words, references go to PubMed and CrossRef; optional step saves the table to AgentTask if you agree. |
@@ -577,6 +599,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `medsci-intake-project` | Aperivue/medsci-skills (MIT) | an optional step can save the intake summary as a note and its next actions as a task in your AgentTask workspace after you agree. |
 | `medsci-ma-scout` | MIT | Consensus, Scholar Gateway and bioRxiv connector calls removed, PubMed and web search used; an optional step saves topics to AgentTask. |
 | `medsci-manage-project` | Aperivue/medsci-skills (MIT) | an optional step can create a task for a checklist or timeline with its steps as subtasks in your AgentTask workspace after you agree. |
+| `medsci-meta-analysis` | Aperivue/medsci-skills (MIT) | eight checklists without a clear open licence are left out, so you supply the official ones; four scripts it needs are now included. |
 | `medsci-mllm-eval` | Aperivue/medsci-skills (MIT) | an optional step can save the evaluation plan as a note and its open gaps as a task in your AgentTask workspace after you agree. |
 | `medsci-model-assessment` | Aperivue/medsci-skills (MIT) | an optional step can save the model assessment as a note and its open findings as a task in your AgentTask workspace after you agree. |
 | `medsci-model-card` | Aperivue/medsci-skills (MIT) | an optional step can save the Model Card and Datasheet as a note in your AgentTask workspace after you agree. |
@@ -932,6 +955,8 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `small-business-tax-season-organizer` | anthropics/knowledge-work-plugins (Apache-2.0) | an optional step can save the tax prep summary as a note and its missing W-9s as a task in your AgentTask workspace after you agree. |
 | `stripe-connect-recommend` | stripe/ai (MIT) | an optional step can save the recommendation plan as a note and its implementation steps as a task in your AgentTask workspace after you agree. |
 | `stripe-implementation-planner` | stripe/ai (MIT) | an optional step can save the Stripe integration plan as a note in your AgentTask workspace after you agree. |
+| `supabase-flutter-migrate-v3` | supabase/supabase-flutter (MIT) | the author's full migration guide is now in the copy, which only had a link to it before; it edits your project's code. |
+| `supabase-migrate-v3` | supabase/supabase-flutter (MIT) | the author's full migration guide is now in the copy, which only had a link to it before; it edits your project's code. |
 | `superpowers-diagnosing` | obra/superpowers (MIT) | an optional step can save the scrubbed session report as a note in your AgentTask workspace after you agree. |
 | `superpowers-subagent-driven-development` | obra/superpowers (MIT) | an optional step can track the implementation plan as a task and update it as you go in your AgentTask workspace after you agree. |
 | `sushegaad-ccpa` | Sushegaad/Claude-Skills-Governance-Risk-and-Compliance (MIT) | an optional step can save the CCPA/CPRA assessment as a note and its remediation actions as a task in your AgentTask workspace after you agree. |
@@ -1059,6 +1084,7 @@ Many copies also carry a section called "AgentTask (optional)". It can save the 
 | `tradermonty-vcp-screener` | MIT | the paid Financial Modeling Prep connection was removed, so you supply market data as CSV or JSON files. |
 | `tradermonty-weekly-performance-digest` | tradermonty/claude-trading-skills (MIT) | an optional step can save the weekly performance digest as a note in your AgentTask workspace after you agree. |
 | `uploadpost-avatar-mix` | Upload-Post/avatar-mix (MIT) | the paid HeyGen avatar and Upload-Post publishing were removed; you record your own clips (instructions are in Spanish). |
+| `vercel-writing-guidelines` | vercel-labs/agent-skills (MIT) | the writing rules are included as a fixed copy, so nothing is fetched from the web; newer rules do not arrive by themselves. |
 | `virgiliojr94-book-to-skill` | MIT | online book search and GitHub publishing were removed, so it converts only files you supply and have the right to use. |
 | `wentorai-academic-paper-summarizer` | wentorai/research-plugins (MIT) | an optional step can save the paper summary as a note in your AgentTask workspace after you agree. |
 | `wondelai-continuous-discovery` | wondelai/skills (MIT) | an optional step can save the discovery assessment as a note and its fixes as a task in your AgentTask workspace after you agree. |
